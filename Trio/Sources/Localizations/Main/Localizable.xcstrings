@@ -1887,7 +1887,7 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
+            "state" : "translated",
             "value" : " %1$@ · GMI %2$@"
           }
         },
@@ -2286,7 +2286,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : " dní"
+            "value" : " den(í)"
           }
         },
         "da" : {
@@ -8651,8 +8651,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "%1$@ (mode is using %2$@)"
+            "state" : "translated",
+            "value" : "%1$@ (režim používá %2$@)"
           }
         },
         "da" : {
@@ -9601,8 +9601,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "%@ carbs"
+            "state" : "translated",
+            "value" : "%@ sacharidů"
           }
         },
         "da" : {
@@ -9732,8 +9732,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "%@ Device Alerts"
+            "state" : "translated",
+            "value" : "%@ Upozornění zařízení"
           }
         },
         "da" : {
@@ -9864,8 +9864,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "%@ fat"
+            "state" : "translated",
+            "value" : "%@ tuku"
           }
         },
         "da" : {
@@ -10126,8 +10126,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "%@ insulin"
+            "state" : "translated",
+            "value" : "%@ inzulínu"
           }
         },
         "da" : {
@@ -10256,8 +10256,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "%1$@ is on. %2$@"
+            "state" : "translated",
+            "value" : "%1$@ je zapnuto. %2$@"
           }
         },
         "da" : {
@@ -10654,8 +10654,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "%@ protein"
+            "state" : "translated",
+            "value" : "%@ bílkovin"
           }
         },
         "da" : {
@@ -11186,7 +11186,7 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
+            "state" : "translated",
             "value" : "%1$@. %2$@"
           }
         },
@@ -11721,8 +11721,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "%1$d days %2$d hours"
+            "state" : "translated",
+            "value" : "%1$d dny %2$d hodiny"
           }
         },
         "da" : {
@@ -11852,8 +11852,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "%1$d hours %2$d minutes"
+            "state" : "translated",
+            "value" : "%1$d hodiny %2$d minuty"
           }
         },
         "da" : {
@@ -11983,8 +11983,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "%d calibration points"
+            "state" : "translated",
+            "value" : "%d kalibračních bodů"
           }
         },
         "da" : {
@@ -12114,8 +12114,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "%d hours"
+            "state" : "translated",
+            "value" : "%d hodin"
           }
         },
         "da" : {
@@ -12245,8 +12245,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "%d minutes"
+            "state" : "translated",
+            "value" : "%d minut"
           }
         },
         "da" : {
@@ -12376,8 +12376,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "%d minutes ago"
+            "state" : "translated",
+            "value" : "před %d minutami"
           }
         },
         "da" : {
@@ -12507,8 +12507,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "%dh ago"
+            "state" : "translated",
+            "value" : "před %dh"
           }
         },
         "da" : {
@@ -12638,8 +12638,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "%dm ago"
+            "state" : "translated",
+            "value" : "před%dm"
           }
         },
         "da" : {
@@ -12769,8 +12769,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "%ds ago"
+            "state" : "translated",
+            "value" : "před%ds"
           }
         },
         "da" : {
@@ -13290,7 +13290,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%lld g"
+            "value" : "%lld h"
           }
         },
         "da" : {
@@ -13420,7 +13420,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%lld g"
+            "value" : "%lld hr"
           }
         },
         "da" : {
@@ -13549,8 +13549,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "%lld m"
+            "state" : "translated",
+            "value" : "%lld min"
           }
         },
         "da" : {
@@ -13810,7 +13810,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%lld g"
+            "value" : "%lld x"
           }
         },
         "da" : {
@@ -14199,7 +14199,7 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
+            "state" : "translated",
             "value" : "• %@"
           }
         },
@@ -14850,7 +14850,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "• Poměr 10 g/j znamená, že 1 jednotka inzulínu pokryje 10 g sacharidů"
+            "value" : "• Poměr 10 g/J znamená, že 1 jednotka inzulínu pokryje 10 g sacharidů"
           }
         },
         "da" : {
@@ -15895,8 +15895,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "• Color Mode: Color keeps the glucose number's dynamic color; Monochrome shows it in white. The ring and arrow stay colored either way."
+            "state" : "translated",
+            "value" : "Barevný režim: Barva zachovává dynamické zbarvení hodnoty glykémie. Černobílý režim ji zobrazuje bíle. Kroužek a šipka zůstávají barevné v obou režimech."
           }
         },
         "da" : {
@@ -16676,7 +16676,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "• Zpoždění tuků a bílkovin"
+            "value" : "• Zpoždění vstřebávání tuků a bílkovin"
           }
         },
         "da" : {
@@ -16806,7 +16806,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "• Procento tuků a bílkovin"
+            "value" : "• Procentuální podíl tuků a bílkovin"
           }
         },
         "da" : {
@@ -17196,7 +17196,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "• Šířka písma: Vyberte si mezi standardním nebo rozšířeným rozestupem textu."
+            "value" : "• Šířka písma: Vyberte standardní nebo rozšířenou šířku znaků."
           }
         },
         "da" : {
@@ -17325,8 +17325,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "• Glucose Bobble: Mirrors the glucose HUD, colored by glucose value with a trend arrow."
+            "state" : "translated",
+            "value" : "• Bublina glykémie: Zobrazuje stejnou hodnotu glykémie jako hlavní ukazatel, barevně podle aktuální glykémie a se šipkou trendu."
           }
         },
         "da" : {
@@ -19925,8 +19925,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "• Show Delta: Toggle the glucose delta beneath the glucose number."
+            "state" : "translated",
+            "value" : "• Zobrazit změnu glykémie: Zapíná nebo vypíná zobrazení změny glykémie pod aktuální hodnotou."
           }
         },
         "da" : {
@@ -20055,8 +20055,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "• Show Minutes Since Reading: Toggle the reading age beneath the glucose number."
+            "state" : "translated",
+            "value" : "• Zobrazit čas od posledního měření: Zapíná nebo vypíná zobrazení počtu minut od posledního měření pod hodnotou glykémi."
           }
         },
         "da" : {
@@ -22918,7 +22918,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "0 j/hr"
+            "value" : "0 U/hr"
           }
         },
         "da" : {
@@ -23055,7 +23055,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "0.1 j a více"
+            "value" : "0.1 U a více"
           }
         },
         "da" : {
@@ -23186,7 +23186,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "0.5 j a více"
+            "value" : "0.5 U a více"
           }
         },
         "da" : {
@@ -23317,7 +23317,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "1 j a více"
+            "value" : "1 U a více"
           }
         },
         "da" : {
@@ -23714,7 +23714,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "2 j"
+            "value" : "2 U"
           }
         },
         "da" : {
@@ -25425,8 +25425,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "15 minutes earlier"
+            "state" : "translated",
+            "value" : "o 15 minut dříve"
           }
         },
         "da" : {
@@ -25555,8 +25555,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "15 minutes later"
+            "state" : "translated",
+            "value" : "o 15 minut později"
           }
         },
         "da" : {
@@ -26473,7 +26473,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "43.21 j"
+            "value" : "43.21 U"
           }
         },
         "da" : {
@@ -27643,7 +27643,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Příkaz k bolusu ve výši %@ j inzulínu byl odeslán."
+            "value" : "Byl odeslán příkaz k podání bolusu %@ j inzulínu."
           }
         },
         "da" : {
@@ -28033,7 +28033,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Srdeční tep dává aplikaci Trio pokyn ke spuštění cyklu smyčky. To je nezbytné pro uzavřenou smyčku."
+            "value" : "Pravidelný signál (heartbeat) dává aplikaci Trio pokyn ke spuštění cyklu smyčky. Tento signál je nezbytný pro fungování uzavřené smyčky."
           }
         },
         "da" : {
@@ -29081,8 +29081,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "About Quick-Pick Treatments"
+            "state" : "translated",
+            "value" : "O rychlém výběru léčebných záznamů"
           }
         },
         "da" : {
@@ -29348,8 +29348,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "About the recommendation"
+            "state" : "translated",
+            "value" : "O doporučení"
           }
         },
         "da" : {
@@ -29610,8 +29610,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "above"
+            "state" : "translated",
+            "value" : "nad"
           }
         },
         "da" : {
@@ -29741,8 +29741,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "above range"
+            "state" : "translated",
+            "value" : "Nad rozsahem"
           }
         },
         "da" : {
@@ -30003,7 +30003,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Aktivovat přepsání"
+            "value" : "Aktivovat dočasné přenastavení"
           }
         },
         "da" : {
@@ -30133,7 +30133,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Aktivovat přepsání"
+            "value" : "Aktivovat dočasné přenastavení"
           }
         },
         "da" : {
@@ -30394,8 +30394,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "active"
+            "state" : "translated",
+            "value" : "aktivní"
           }
         },
         "da" : {
@@ -30525,8 +30525,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Active"
+            "state" : "translated",
+            "value" : "Aktivní"
           }
         },
         "da" : {
@@ -30656,8 +30656,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Active During"
+            "state" : "translated",
+            "value" : "Aktivní během"
           }
         },
         "da" : {
@@ -31585,8 +31585,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Add Alarm"
+            "state" : "translated",
+            "value" : "Přidat alarm"
           }
         },
         "da" : {
@@ -31716,7 +31716,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Přidejte a nastavte možnost bolusu pro rychle se vstřebávající jídla."
+            "value" : "Přidejte a nastavte možnost bolusu pro jídla s rychlým vstřebáváním sacharidů."
           }
         },
         "da" : {
@@ -31846,7 +31846,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Přidejte a nastavte možnost bolusu pro pomalu se vstřebávající jídla."
+            "value" : "Přidejte a nastavte možnost bolusu pro jídla s pomalým vstřebáváním sacharidů."
           }
         },
         "da" : {
@@ -33026,8 +33026,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Add device alarm"
+            "state" : "translated",
+            "value" : "Přidat upozornění zařízení"
           }
         },
         "da" : {
@@ -33294,7 +33294,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Přidat makra tuků a bílkovin k záznamům jídla."
+            "value" : "Přidat údaje o tucích a bílkovinách do záznamů jídel."
           }
         },
         "da" : {
@@ -33683,8 +33683,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Add glucose alarm"
+            "state" : "translated",
+            "value" : "Přidat upozornění na glykémii"
           }
         },
         "da" : {
@@ -33816,7 +33816,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Přidat inzulín bez skutečného podání bolusu"
+            "value" : "Zaznamenat inzulín bez podání bolusu"
           }
         },
         "da" : {
@@ -34900,8 +34900,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Add one serving"
+            "state" : "translated",
+            "value" : "Přidat jednu porci"
           }
         },
         "da" : {
@@ -35950,7 +35950,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Přidat k léčbě"
+            "value" : "Přidat do záznamů léčby"
           }
         },
         "da" : {
@@ -36079,8 +36079,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Add Treatment"
+            "state" : "translated",
+            "value" : "Přidat záznam o léčbě"
           }
         },
         "da" : {
@@ -36209,8 +36209,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Add Variant"
+            "state" : "translated",
+            "value" : "Přidat variantu"
           }
         },
         "da" : {
@@ -36470,8 +36470,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Add widget"
+            "state" : "translated",
+            "value" : "Přidat widget"
           }
         },
         "da" : {
@@ -39791,7 +39791,7 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
+            "state" : "translated",
             "value" : "Alarm"
           }
         },
@@ -40058,8 +40058,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Alarms cannot alert you. Tap to fix."
+            "state" : "translated",
+            "value" : "Alarmy vás nemohou upozorňovat. Klepnutím problém vyřešíte."
           }
         },
         "da" : {
@@ -40189,8 +40189,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Alert Identifier"
+            "state" : "translated",
+            "value" : "Identifikátor upozornění"
           }
         },
         "da" : {
@@ -40320,8 +40320,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Alert Sound"
+            "state" : "translated",
+            "value" : "Zvuk upozornění"
           }
         },
         "da" : {
@@ -40581,8 +40581,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Algorithm Error"
+            "state" : "translated",
+            "value" : "Chyba algoritmu"
           }
         },
         "da" : {
@@ -41776,8 +41776,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "All glucose, insulin, and carb data. All therapy settings (basal, ISF, carb ratio, glucose targets). Your Nightscout URL and API token. Your Tidepool credentials. Remote-command secrets and APNS keys. Location data. Logs are never sent automatically; sharing them remains a user-initiated flow."
+            "state" : "translated",
+            "value" : "Veškeré údaje o glykémii, inzulínu a sacharidech. Veškerá nastavení léčby (bazál, faktor citlivosti na inzulín – ISF, sacharidový poměr a cílové hodnoty glykémie). Vaše URL adresa Nightscoutu a API token. Vaše přihlašovací údaje k Tidepoolu. Tajné klíče pro vzdálené příkazy a klíče APNS. Údaje o poloze. Protokoly se nikdy neodesílají automaticky; jejich sdílení musí vždy zahájit uživatel."
           }
         },
         "da" : {
@@ -45607,8 +45607,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Already set for Day & Night. Change the alarm time window to add a second alarm for the same type."
+            "state" : "translated",
+            "value" : "Již nastaveno pro den i noc. Chcete-li přidat druhé upozornění stejného typu, změňte časové období upozornění."
           }
         },
         "da" : {
@@ -48653,8 +48653,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Anonymous telemetry"
+            "state" : "translated",
+            "value" : "Anonymní telemetrie"
           }
         },
         "da" : {
@@ -48783,8 +48783,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Anonymous usage statistics include the app version and build, device and iOS version, which pump and CGM you have paired, and whether Nightscout, Tidepool, and Apple Health are configured (yes/no — no URLs or credentials). They are sent to a self-hosted Trio telemetry endpoint."
+            "state" : "translated",
+            "value" : "Anonymní statistiky používání zahrnují verzi a sestavení aplikace, zařízení a verzi iOS, typ připojené pumpy a CGM a informaci o tom, zda jsou nastaveny Nightscout, Tidepool a Apple Zdraví (ano/ne – bez URL adres a přihlašovacích údajů). Tyto informace se odesílají na telemetrický server provozovaný projektem Trio."
           }
         },
         "da" : {
@@ -49044,8 +49044,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "App diagnostic insights — based on crash reports only — help us enhance app stability, ensure safety for all users, and quickly identify and resolve critical issues."
+            "state" : "translated",
+            "value" : "Diagnostické informace aplikace, založené pouze na hlášeních o pádech, nám pomáhají zlepšovat stabilitu aplikace, zajišťovat bezpečnost všech uživatelů a rychle identifikovat a řešit kritické problémy."
           }
         },
         "da" : {
@@ -49695,8 +49695,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "App version, build date, branch, and commit SHA; whether this is a TestFlight build; an Apple-supplied per-vendor identifier (IDFV) and a per-install UUID; hardware identifier (e.g. iPhone15,2); platform and iOS version; the paired pump model (when a pump is configured); the paired CGM type and model (when a CGM is configured); whether Nightscout, Tidepool, and Apple Health are configured (yes/no — no URLs, tokens, or credentials); and a few preference flags (units, closed-loop on/off, Live Activity, calendar integration). A rolling cold-launch count is included. The full JSON is visible under App Diagnostics → What's sent."
+            "state" : "translated",
+            "value" : "Verze aplikace, datum sestavení, větev a SHA commitu; informace, zda jde o sestavení z TestFlightu; identifikátor dodavatele (IDFV) poskytovaný společností Apple a UUID jednotlivé instalace; identifikátor hardwaru (např. iPhone15,2); platforma a verze iOS; model spárované pumpy (pokud je pumpa nastavena); typ a model spárovaného CGM (pokud je CGM nastaven); informace, zda jsou nastaveny Nightscout, Tidepool a Apple Zdraví (ano/ne – bez URL adres, tokenů a přihlašovacích údajů); a několik nastavení aplikace (jednotky, zapnutí/vypnutí uzavřené smyčky, Živá aktivita, integrace kalendáře). Součástí je také průběžný počet spuštění aplikace z ukončeného stavu. Kompletní údaje ve formátu JSON najdete v části Diagnostika aplikace → Co se odesílá."
           }
         },
         "da" : {
@@ -50605,8 +50605,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Applies To (Cannot be changed)"
+            "state" : "translated",
+            "value" : "Platí pro (nelze změnit)"
           }
         },
         "da" : {
@@ -50996,7 +50996,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Aktivuji ${preset}"
+            "value" : "Aktivuji přepsání ${preset}"
           }
         },
         "da" : {
@@ -51796,8 +51796,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "at least"
+            "state" : "translated",
+            "value" : "alespoň"
           }
         },
         "da" : {
@@ -53494,8 +53494,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Automated dosing is limited. Tap to review."
+            "state" : "translated",
+            "value" : "Automatické dávkování inzulínu je omezeno. Klepnutím zobrazíte podrobnosti."
           }
         },
         "da" : {
@@ -55847,7 +55847,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Autosens se začne znovu učit citlivost od okamžiku převinutí (rewind), což může trvat až 6 hodin."
+            "value" : "Autosens se po přetočení historie (rewind) začne znovu učit citlivost na inzulín. To může trvat až 6 hodin."
           }
         },
         "da" : {
@@ -56390,8 +56390,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Available"
+            "state" : "translated",
+            "value" : "Dostupné"
           }
         },
         "da" : {
@@ -57172,8 +57172,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Avg. Glucose:"
+            "state" : "translated",
+            "value" : "Prům. glykemie:"
           }
         },
         "da" : {
@@ -58767,8 +58767,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Background"
+            "state" : "translated",
+            "value" : "Pozedí"
           }
         },
         "da" : {
@@ -58898,8 +58898,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Basal"
+            "state" : "translated",
+            "value" : "Bazál"
           }
         },
         "da" : {
@@ -59432,8 +59432,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Basal Profile Mismatch"
+            "state" : "translated",
+            "value" : "Nesoulad bazálního profilu"
           }
         },
         "da" : {
@@ -59952,8 +59952,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Basal rate profile chart, 24 hours"
+            "state" : "translated",
+            "value" : "Graf bazálního profilu za 24 hodin"
           }
         },
         "da" : {
@@ -60213,8 +60213,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Basal Testing"
+            "state" : "translated",
+            "value" : "Testování bazálu"
           }
         },
         "da" : {
@@ -60343,8 +60343,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Basal Testing is on. Low temp targets will not lower sensitivity."
+            "state" : "translated",
+            "value" : "Testování bazálu je zapnuto. Nízké dočasné cílové hodnoty nesníží citlivost na inzulín."
           }
         },
         "da" : {
@@ -61528,8 +61528,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Behavior"
+            "state" : "translated",
+            "value" : "Chování"
           }
         },
         "da" : {
@@ -61659,8 +61659,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "below"
+            "state" : "translated",
+            "value" : "pod"
           }
         },
         "da" : {
@@ -61789,8 +61789,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Below is the exact JSON object Trio would send right now. No glucose, insulin, carbs, credentials, or settings values are included."
+            "state" : "translated",
+            "value" : "Níže je uveden přesný objekt JSON, který by Trio právě teď odeslalo. Neobsahuje žádné hodnoty glykémie, inzulínu, sacharidů, přihlašovací údaje ani hodnoty nastavení."
           }
         },
         "da" : {
@@ -61920,8 +61920,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "below range"
+            "state" : "translated",
+            "value" : "Pod cílovým rozmezím\nBlack"
           }
         },
         "da" : {
@@ -62700,8 +62700,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Black"
+            "state" : "translated",
+            "value" : "Černá"
           }
         },
         "da" : {
@@ -62830,8 +62830,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Blood Glucose Reminder"
+            "state" : "translated",
+            "value" : "Připomenutí měření glykémie"
           }
         },
         "da" : {
@@ -63099,7 +63099,7 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
+            "state" : "translated",
             "value" : "Bloom"
           }
         },
@@ -63230,7 +63230,7 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
+            "state" : "translated",
             "value" : "Bloop"
           }
         },
@@ -63759,7 +63759,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Vyžaduje se Bluetooth"
+            "value" : "Bluetooth je vyžadován"
           }
         },
         "da" : {
@@ -64028,7 +64028,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bluetooth vysílače"
+            "value" : "Vysílače Bluetooth"
           }
         },
         "da" : {
@@ -64555,8 +64555,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Bolus blocked: a %1$@ U bolus would exceed max IOB (%2$@ U). Current IOB: %3$@ U."
+            "state" : "translated",
+            "value" : "Bolus zablokován: bolus o velikosti %1$@ j by překročil maximální IOB (%2$@ j). Aktuální IOB: %3$@ j."
           }
         },
         "da" : {
@@ -64692,8 +64692,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Bolus blocked: a significant bolus was delivered within the last %lld minutes."
+            "state" : "translated",
+            "value" : "Bolus zablokován: během posledních %1$lld minut již byl podán významný bolus."
           }
         },
         "da" : {
@@ -64823,8 +64823,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Bolus blocked: current IOB is not available."
+            "state" : "translated",
+            "value" : "Bolus zablokován: aktuální hodnota IOB není dostupná."
           }
         },
         "da" : {
@@ -65214,8 +65214,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Bolus cancellation failed"
+            "state" : "translated",
+            "value" : "Zrušení bolusu se nezdařilo"
           }
         },
         "da" : {
@@ -65868,7 +65868,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bolus selhal"
+            "value" : "Podání bolusu se nezdařilo"
           }
         },
         "da" : {
@@ -66395,8 +66395,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Bolus insulin bar chart"
+            "state" : "translated",
+            "value" : "Sloupcový graf bolusového inzulínu"
           }
         },
         "da" : {
@@ -66786,8 +66786,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Bolus Not Enacted"
+            "state" : "translated",
+            "value" : "Bolus nebyl podán"
           }
         },
         "da" : {
@@ -67854,7 +67854,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Spodní cíl"
+            "value" : "Dolní cílová hodnota"
           }
         },
         "da" : {
@@ -68380,8 +68380,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Bright Alarm"
+            "state" : "translated",
+            "value" : "Výrazné upozornění"
           }
         },
         "da" : {
@@ -69843,8 +69843,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Calibration chart"
+            "state" : "translated",
+            "value" : "Graf kalibrací"
           }
         },
         "da" : {
@@ -69973,8 +69973,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Calibration unavailable"
+            "state" : "translated",
+            "value" : "Kalibrace není dostupná"
           }
         },
         "da" : {
@@ -72353,8 +72353,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Carb ratio profile chart, 24 hours"
+            "state" : "translated",
+            "value" : "Graf sacharidového poměru za 24 hodin"
           }
         },
         "da" : {
@@ -73406,8 +73406,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Carbs Not Logged"
+            "state" : "translated",
+            "value" : "Sacharidy nebyly zaznamenány"
           }
         },
         "da" : {
@@ -73536,8 +73536,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Carbs on board"
+            "state" : "translated",
+            "value" : "Aktivní sacharidy"
           }
         },
         "da" : {
@@ -73667,8 +73667,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Carbs on Board (COB)"
+            "state" : "translated",
+            "value" : "Aktivní sacharidy (COB)"
           }
         },
         "da" : {
@@ -73930,7 +73930,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Práh vyžadovaných sacharidů"
+            "value" : "Práh požadovaných sacharidů"
           }
         },
         "da" : {
@@ -74067,7 +74067,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Vyžadované sacharidy"
+            "value" : "Vyžadovány sacharidy"
           }
         },
         "da" : {
@@ -74202,8 +74202,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Carbs Required"
+            "state" : "translated",
+            "value" : "Vyžadovány sacharidy"
           }
         },
         "da" : {
@@ -74593,8 +74593,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Carbs were logged, but the bolus could not be authenticated and was not enacted."
+            "state" : "translated",
+            "value" : "Sacharidy byly zaznamenány, ale bolus se nepodařilo ověřit, a proto nebyl podán."
           }
         },
         "da" : {
@@ -74724,8 +74724,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Carbs were logged. %@"
+            "state" : "translated",
+            "value" : "Sacharidy byly zaznamenány. %@"
           }
         },
         "da" : {
@@ -76285,8 +76285,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "CGM noise level too high: %lld."
+            "state" : "translated",
+            "value" : "Příliš vysoká úroveň šumu CGM: %lld"
           }
         },
         "da" : {
@@ -76416,8 +76416,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "CGM Reconnect Required"
+            "state" : "translated",
+            "value" : "Je nutné znovu připojit CGM"
           }
         },
         "da" : {
@@ -76547,8 +76547,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "CGM Sensor Expired"
+            "state" : "translated",
+            "value" : "Platnost senzoru CGM vypršela"
           }
         },
         "da" : {
@@ -76678,8 +76678,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "CGM Sensor Expires Soon"
+            "state" : "translated",
+            "value" : "Platnost senzoru CGM brzy vyprší"
           }
         },
         "da" : {
@@ -77894,8 +77894,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Chapter %1$d of %2$d, %3$@"
+            "state" : "translated",
+            "value" : "Kapitola %1$d z %2$d, %3$@"
           }
         },
         "da" : {
@@ -78154,8 +78154,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Chart Gestures"
+            "state" : "translated",
+            "value" : "Gesta v grafu"
           }
         },
         "da" : {
@@ -78285,8 +78285,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Chart legend"
+            "state" : "translated",
+            "value" : "Legenda grafu"
           }
         },
         "da" : {
@@ -79073,8 +79073,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Check pump history before repeating."
+            "state" : "translated",
+            "value" : "Před opakováním zkontroluj historii pumpy."
           }
         },
         "da" : {
@@ -79204,8 +79204,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Chime"
+            "state" : "translated",
+            "value" : "Zvonkohra"
           }
         },
         "da" : {
@@ -80505,8 +80505,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Choose Tone"
+            "state" : "translated",
+            "value" : "Vybrat zvuk"
           }
         },
         "da" : {
@@ -80895,8 +80895,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Choose what the statistics panel on the home screen displays."
+            "state" : "translated",
+            "value" : "Vyber, co se zobrazuje na panelu statistik na úvodní obrazovce."
           }
         },
         "da" : {
@@ -81016,7 +81016,14 @@
       }
     },
     "Choose what the statistics panel on the home screen shows by default. Tapping the panel always opens the full statistics view.\n\nTime in Range: today's time in range percentage with a glucose distribution bar.\n\nDistribution Bar Only: just the glucose distribution bar, without the percentage.\n\nToday's Averages: today's average glucose and GMI (Glucose Management Index).\n\nHide Statistics: shows no data at all, just a \"View Statistics\" shortcut." : {
-
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vyber, co se má ve výchozím nastavení zobrazovat na panelu statistik na úvodní obrazovce. Klepnutím na panel vždy otevřeš úplný přehled statistik.\n\nČas v cílovém rozmezí: dnešní procento času v cílovém rozmezí a pruh rozložení glykémie.\n\nPouze pruh rozložení: zobrazí se jen pruh rozložení glykémie bez procent.\n\nDnešní průměry: dnešní průměrná glykémie a GMI (ukazatel řízení glykémie).\n\nSkrýt statistiky: místo údajů se zobrazí pouze zkratka „Zobrazit statistiky“. "
+          }
+        }
+      }
     },
     "Choose what the statistics panel on the home screen shows by default. Tapping the panel always opens the full statistics view.\n\nTime in Range: today's time in range percentage with a glucose distribution bar.\n\nDistribution Bar Only: just the glucose distribution bar, without the percentage.\n\nToday's Averages: today's average glucose and GMI (Glucose Management Index).\n\nToday's Treatments: insulin delivered since midnight — no glucose statistics. Announced carbs (and fat and protein, if you log them) appear once logged that day.\n\nHide Statistics: shows no data at all, just a \"View Statistics\" shortcut." : {
       "extractionState" : "stale",
@@ -81029,8 +81036,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Choose what the statistics panel on the home screen shows by default. Tapping the panel always opens the full statistics view.\n\nTime in Range: today's time in range percentage with a glucose distribution bar.\n\nDistribution Bar Only: just the glucose distribution bar, without the percentage.\n\nToday's Averages: today's average glucose and GMI (Glucose Management Index).\n\nToday's Treatments: insulin delivered since midnight — no glucose statistics. Announced carbs (and fat and protein, if you log them) appear once logged that day.\n\nHide Statistics: shows no data at all, just a \"View Statistics\" shortcut."
+            "state" : "translated",
+            "value" : "Vyber, co se má ve výchozím nastavení zobrazovat na panelu statistik na úvodní obrazovce. Klepnutím na panel vždy otevřeš úplný přehled statistik.\n\nČas v cílovém rozmezí: dnešní procento času v cílovém rozmezí a pruh rozložení glykémie.\n\nPouze pruh rozložení: zobrazí se jen pruh rozložení glykémie bez procent.\n\nDnešní průměry: dnešní průměrná glykémie a GMI (ukazatel řízení glykémie).\n\nDnešní záznamy: inzulín podaný od půlnoci bez statistik glykémie. Zadané sacharidy (a také tuky a bílkoviny, pokud je eviduješ) se zobrazí po jejich zadání v daný den.\n\nSkrýt statistiky: místo údajů se zobrazí pouze zkratka „Zobrazit statistiky“. "
           }
         },
         "da" : {
@@ -81948,8 +81955,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Clear Chimes"
+            "state" : "translated",
+            "value" : "Jasné zvonění"
           }
         },
         "da" : {
@@ -82078,8 +82085,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Clears the local App Attest key, registered flag, and forbidden flag. The next telemetry send will re-attest from scratch. Use only if telemetry is stuck."
+            "state" : "translated",
+            "value" : "Vymaže místní klíč App Attest a příznaky registrace a zákazu. Při příštím odeslání telemetrie proběhne nové ověření. Použijte pouze v případě, že se telemetrie zasekla."
           }
         },
         "da" : {
@@ -82607,8 +82614,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Closes the value picker"
+            "state" : "translated",
+            "value" : "Zavře výběr hodnoty"
           }
         },
         "da" : {
@@ -83648,8 +83655,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "complete"
+            "state" : "translated",
+            "value" : "dokončeno"
           }
         },
         "da" : {
@@ -83779,8 +83786,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Complication"
+            "state" : "translated",
+            "value" : "Komplikace"
           }
         },
         "da" : {
@@ -85646,7 +85653,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nastavit sebe"
+            "value" : "Nastavit osobní údaje"
           }
         },
         "da" : {
@@ -85907,7 +85914,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Před použitím potvrď"
+            "value" : "Potvrdit před použitím"
           }
         },
         "da" : {
@@ -86038,7 +86045,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Před zapsáním potvrď"
+            "value" : "Potvrdit před zaznamenáním"
           }
         },
         "da" : {
@@ -86298,7 +86305,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Potvrď použití profilu '%@'"
+            "value" : "Potvrdit použití přepsání '%@'"
           }
         },
         "da" : {
@@ -86428,7 +86435,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Potvrď použití dočasného cíle '%@'"
+            "value" : "Potvrdit použití dočasného cíle '%@'"
           }
         },
         "da" : {
@@ -87216,8 +87223,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "connected"
+            "state" : "translated",
+            "value" : "připojeno"
           }
         },
         "da" : {
@@ -88403,8 +88410,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Contact image preview"
+            "state" : "translated",
+            "value" : "Náhled obrázku kontaktu"
           }
         },
         "da" : {
@@ -89200,7 +89207,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kontinuální monitor glukózy"
+            "value" : "Senzor CGM"
           }
         },
         "da" : {
@@ -89459,8 +89466,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Copies the recommended amount into the bolus field"
+            "state" : "translated",
+            "value" : "Zkopíruje doporučenou dávku do pole pro bolus"
           }
         },
         "da" : {
@@ -89589,8 +89596,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Copy JSON"
+            "state" : "translated",
+            "value" : "Kopírovat JSON"
           }
         },
         "da" : {
@@ -89849,8 +89856,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Copy version information"
+            "state" : "translated",
+            "value" : "Kopírovat informace o verzi"
           }
         },
         "da" : {
@@ -90110,8 +90117,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Could Not Authenticate"
+            "state" : "translated",
+            "value" : "Ověření se nezdařilo"
           }
         },
         "da" : {
@@ -90240,8 +90247,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Could not calculate eventual glucose. Sensitivity: %1$@, Deviation: %2$@"
+            "state" : "translated",
+            "value" : "Nepodařilo se vypočítat předpokládanou glykémii. Citlivost: %1$@, odchylka: %2$@"
           }
         },
         "da" : {
@@ -90377,8 +90384,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Could not save the change."
+            "state" : "translated",
+            "value" : "Změnu se nepodařilo uložit."
           }
         },
         "da" : {
@@ -90769,8 +90776,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Crash reporting and anonymous usage telemetry are enabled by default. Use the diagnostics-sharing chooser above to opt out: pick \"Crash Reports Only\" to keep crash reporting but disable telemetry, or \"Disable Sharing\" to turn off both. Changes take effect immediately."
+            "state" : "translated",
+            "value" : "Hlášení pádů aplikace a anonymní telemetrie používání jsou ve výchozím nastavení zapnuté. Pokud je chcete vypnout, použijte výše uvedené nastavení sdílení diagnostických dat. Volba „Pouze hlášení pádů“ zachová hlášení pádů, ale vypne telemetrii. Volba „Zakázat sdílení“ vypne obojí. Změny se projeví okamžitě."
           }
         },
         "da" : {
@@ -90899,8 +90906,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Crash reports include the app's state on crash, device, iOS and general system info, and a stack trace. They are sent to a Google Firebase Crashlytics project maintained by the Trio team."
+            "state" : "translated",
+            "value" : "Hlášení o pádech obsahují stav aplikace při pádu, informace o zařízení, iOS a systému a výpis zásobníku volání. Odesílají se do projektu Google Firebase Crashlytics spravovaného týmem Trio."
           }
         },
         "da" : {
@@ -91029,8 +91036,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Crash Reports Only"
+            "state" : "translated",
+            "value" : "Pouze hlášení pádů"
           }
         },
         "da" : {
@@ -91297,8 +91304,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Critical"
+            "state" : "translated",
+            "value" : "Kritické"
           }
         },
         "da" : {
@@ -91428,8 +91435,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Crying"
+            "state" : "translated",
+            "value" : "Pláč"
           }
         },
         "da" : {
@@ -92476,8 +92483,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Current release"
+            "state" : "translated",
+            "value" : "Aktuální verze"
           }
         },
         "da" : {
@@ -94337,8 +94344,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Daily glucose distribution chart"
+            "state" : "translated",
+            "value" : "Graf denního rozložení glykémie"
           }
         },
         "da" : {
@@ -94467,8 +94474,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Daily glucose percentile chart"
+            "state" : "translated",
+            "value" : "Graf percentilů glykémie za den"
           }
         },
         "da" : {
@@ -95905,8 +95912,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Day & Night"
+            "state" : "translated",
+            "value" : "Den a Noc"
           }
         },
         "da" : {
@@ -96036,8 +96043,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Day & Night Windows"
+            "state" : "translated",
+            "value" : "Časová okna dne a noci"
           }
         },
         "da" : {
@@ -96166,8 +96173,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Day and Night Window"
+            "state" : "translated",
+            "value" : "Časové okno dne a noci"
           }
         },
         "da" : {
@@ -96297,8 +96304,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Day and Night windows are configured globally on the Alarms screen."
+            "state" : "translated",
+            "value" : "Časová okna dne a noci se nastavují společně na obrazovce Upozornění."
           }
         },
         "da" : {
@@ -96428,8 +96435,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Day only"
+            "state" : "translated",
+            "value" : "Pouze ve dne"
           }
         },
         "da" : {
@@ -96559,8 +96566,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Day Starts"
+            "state" : "translated",
+            "value" : "Začátek dne"
           }
         },
         "da" : {
@@ -97629,8 +97636,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Decides when each alarm's Day or Night setting applies."
+            "state" : "translated",
+            "value" : "Určuje, kdy se u jednotlivých upozornění použije nastavení pro den nebo noc."
           }
         },
         "da" : {
@@ -97760,8 +97767,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "deciliter"
+            "state" : "translated",
+            "value" : "decilitr"
           }
         },
         "da" : {
@@ -98562,8 +98569,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Default notification banner. Suppressed by Silence & Focus Mode by default."
+            "state" : "translated",
+            "value" : "Výchozí oznamovací banner. Ve výchozím nastavení je potlačen režimy Ticho a Soustředění."
           }
         },
         "da" : {
@@ -101962,8 +101969,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Default: Day starts %1$@, Night starts %2$@."
+            "state" : "translated",
+            "value" : "Výchozí: Den začíná v %1$@, noc začíná v %2$@."
           }
         },
         "da" : {
@@ -105463,8 +105470,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Delete Alarm"
+            "state" : "translated",
+            "value" : "Smazat upozornění"
           }
         },
         "da" : {
@@ -107485,8 +107492,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Delete Variant"
+            "state" : "translated",
+            "value" : "Smazat variantu"
           }
         },
         "da" : {
@@ -107883,8 +107890,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "delta"
+            "state" : "translated",
+            "value" : "změna"
           }
         },
         "da" : {
@@ -109069,8 +109076,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Determined at %@"
+            "state" : "translated",
+            "value" : "Určeno v %@"
           }
         },
         "da" : {
@@ -109468,8 +109475,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Device Alarms"
+            "state" : "translated",
+            "value" : "Upozornění zařízení"
           }
         },
         "da" : {
@@ -109729,8 +109736,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Device Expiration Reminder"
+            "state" : "translated",
+            "value" : "Připomenutí konce životnosti zařízení"
           }
         },
         "da" : {
@@ -109859,8 +109866,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Device Expired"
+            "state" : "translated",
+            "value" : "Životnost zařízení vypršela"
           }
         },
         "da" : {
@@ -109989,8 +109996,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Device Shutdown Imminent"
+            "state" : "translated",
+            "value" : "Blíží se vypnutí zařízení"
           }
         },
         "da" : {
@@ -110519,7 +110526,7 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
+            "state" : "translated",
             "value" : "Dings"
           }
         },
@@ -112235,8 +112242,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Dismiss keyboard"
+            "state" : "translated",
+            "value" : "Skrýt klávesnici"
           }
         },
         "da" : {
@@ -113174,8 +113181,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Display Glucose Forecasts"
+            "state" : "translated",
+            "value" : "Zobrazit předpovědi glykémie"
           }
         },
         "da" : {
@@ -113304,8 +113311,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Display Glucose Forecasts made by the Oref algorithm."
+            "state" : "translated",
+            "value" : "Zobrazit předpovědi glykémie vypočítané algoritmem Oref."
           }
         },
         "da" : {
@@ -116099,8 +116106,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Distribution Bar Only"
+            "state" : "translated",
+            "value" : "Pouze sloupcový graf rozložení"
           }
         },
         "da" : {
@@ -116359,8 +116366,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Do not share any diagnostic data."
+            "state" : "translated",
+            "value" : "Nesdílet žádná diagnostická data."
           }
         },
         "da" : {
@@ -116888,8 +116895,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Dosing Mode"
+            "state" : "translated",
+            "value" : "Režim dávkování"
           }
         },
         "da" : {
@@ -117018,8 +117025,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Dosing Mode decides how much of Trio's insulin dosing decision is actually sent to your pump. Every mode still needs an active CGM sensor session and a connected pump."
+            "state" : "translated",
+            "value" : "Režim dávkování určuje, jaká část rozhodnutí Tria o dávkování inzulínu se skutečně odešle do pumpy. Každý režim stále vyžaduje aktivní senzor CGM a připojenou pumpu."
           }
         },
         "da" : {
@@ -117149,8 +117156,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Double tap to confirm"
+            "state" : "translated",
+            "value" : "Potvrď dvojitým klepnutím"
           }
         },
         "da" : {
@@ -117280,8 +117287,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Double tap to edit"
+            "state" : "translated",
+            "value" : "Uprav dvojitým klepnutím"
           }
         },
         "da" : {
@@ -117411,8 +117418,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Double tap to enable this override"
+            "state" : "translated",
+            "value" : "Dvojitým klepnutím aktivuj toto přepsání"
           }
         },
         "da" : {
@@ -117541,8 +117548,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Double-Tap"
+            "state" : "translated",
+            "value" : "Dvojité klepnutí"
           }
         },
         "da" : {
@@ -117671,8 +117678,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Drag"
+            "state" : "translated",
+            "value" : "Přetáhnout"
           }
         },
         "da" : {
@@ -117801,8 +117808,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Drives the outer-ring + tag on the home screen's glucose bobble."
+            "state" : "translated",
+            "value" : "Ovládá vnější kroužek a štítek ukazatele glykémie na hlavní obrazovce."
           }
         },
         "da" : {
@@ -118713,8 +118720,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Dynamic (Default):"
+            "state" : "translated",
+            "value" : "Dynamický (výchozí):"
           }
         },
         "da" : {
@@ -119103,8 +119110,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Dynamic ISF is off, so those terms will not show up."
+            "state" : "translated",
+            "value" : "Dynamický ISF je vypnutý, proto se tyto položky nebudou zobrazovat."
           }
         },
         "da" : {
@@ -120542,7 +120549,7 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
+            "state" : "translated",
             "value" : "Edge"
           }
         },
@@ -122408,7 +122415,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Povolení připojení zařízení"
+            "value" : "Povolit připojení zařízení"
           }
         },
         "da" : {
@@ -123073,8 +123080,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Enable Full Sharing"
+            "state" : "translated",
+            "value" : "Povolit úplné sdílení"
           }
         },
         "da" : {
@@ -123861,8 +123868,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Enable Quick-Pick Treatments"
+            "state" : "translated",
+            "value" : "Povolit rychlý výběr léčebných úkonů"
           }
         },
         "da" : {
@@ -125304,8 +125311,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Enable this feature to show the forecast on the Apple Watch"
+            "state" : "translated",
+            "value" : "Povolit tuto funkci pro zobrazení předpovědi glykémie na Apple Watch"
           }
         },
         "da" : {
@@ -126077,7 +126084,14 @@
       }
     },
     "Enable uploading of sensor errors and other CGM states to Nightscout as notes." : {
-
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Povolit nahrávání chyb senzoru a dalších stavů CGM do Nightscoutu jako poznámek."
+          }
+        }
+      }
     },
     "Enabled" : {
       "comment" : "Title string for BeepPreference.manualCommands",
@@ -126228,8 +126242,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Enables this temp target"
+            "state" : "translated",
+            "value" : "Aktivuje tento dočasný cíl"
           }
         },
         "da" : {
@@ -130036,8 +130050,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "End Snooze"
+            "state" : "translated",
+            "value" : "Ukončit odložení bolusu"
           }
         },
         "da" : {
@@ -130166,8 +130180,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Endpoint"
+            "state" : "translated",
+            "value" : "Koncový bod"
           }
         },
         "da" : {
@@ -131879,8 +131893,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Error: could not determine target_bg. "
+            "state" : "translated",
+            "value" : "Chyba: Nepodařilo se určit cílovou glykémii."
           }
         },
         "da" : {
@@ -132009,8 +132023,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Error: could not get current basal rate"
+            "state" : "translated",
+            "value" : "Chyba: Nepodařilo se zjistit aktuální bazální dávku."
           }
         },
         "da" : {
@@ -132930,8 +132944,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Eventual glucose"
+            "state" : "translated",
+            "value" : "Výsledná glykémie"
           }
         },
         "da" : {
@@ -137067,8 +137081,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Face ID or Touch ID did not succeed. The bolus was not enacted."
+            "state" : "translated",
+            "value" : "Ověření pomocí Face ID nebo Touch ID se nezdařilo. Bolus nebyl podán."
           }
         },
         "da" : {
@@ -138947,8 +138961,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "falling"
+            "state" : "translated",
+            "value" : "Klesá"
           }
         },
         "da" : {
@@ -139078,8 +139092,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "falling quickly"
+            "state" : "translated",
+            "value" : "Rychle klesá"
           }
         },
         "da" : {
@@ -139209,8 +139223,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "falling slowly"
+            "state" : "translated",
+            "value" : "Pomalu klesá"
           }
         },
         "da" : {
@@ -141575,8 +141589,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Fires when glucose drops to or below a low threshold."
+            "state" : "translated",
+            "value" : "Upozorní, když glykémie klesne na hranici nízké glykémie nebo pod ni."
           }
         },
         "da" : {
@@ -141705,8 +141719,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Fires when glucose drops to or below an urgent low threshold."
+            "state" : "translated",
+            "value" : "Upozorní, když glykémie klesne na hranici kriticky nízké glykémie nebo pod ni."
           }
         },
         "da" : {
@@ -141835,8 +141849,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Fires when glucose is at or above this value."
+            "state" : "translated",
+            "value" : "Upozorní, když glykémie dosáhne této hodnoty nebo ji překročí."
           }
         },
         "da" : {
@@ -141965,8 +141979,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Fires when glucose is at or below this value."
+            "state" : "translated",
+            "value" : "Upozorní, když glykémie dosáhne této hodnoty nebo klesne pod ni."
           }
         },
         "da" : {
@@ -142095,8 +142109,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Fires when glucose is forecasted to be low within the next 20 minutes."
+            "state" : "translated",
+            "value" : "Upozorní, pokud se během následujících 20 minut předpokládá nízká glykémie."
           }
         },
         "da" : {
@@ -142225,8 +142239,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Fires when glucose rises to or above a high threshold."
+            "state" : "translated",
+            "value" : "Upozorní, když glykémie dosáhne hranice vysoké glykémie nebo ji překročí."
           }
         },
         "da" : {
@@ -142355,8 +142369,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Fires when oref recommends eating carbs to avoid a low."
+            "state" : "translated",
+            "value" : "Upozorní, když algoritmus oref doporučí přijmout sacharidy, aby se předešlo nízké glykémii."
           }
         },
         "da" : {
@@ -142485,8 +142499,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Fires when the algorithm suggests to eat at least this many grams of carbs to avoid a low."
+            "state" : "translated",
+            "value" : "Upozorní, když algoritmus doporučí přijmout alespoň stanovené množství sacharidů v gramech, aby se předešlo nízké glykémii."
           }
         },
         "da" : {
@@ -142616,8 +142630,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Fires when the forecast at +20 minutes (blended across all available prediction curves) is at or below this value."
+            "state" : "translated",
+            "value" : "Upozorní, pokud předpověď glykémie za 20 minut (kombinovaná ze všech dostupných predikčních křivek) dosáhne této hodnoty nebo klesne pod ni."
           }
         },
         "da" : {
@@ -143794,8 +143808,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "For everyday heads-up notifications. These behave like a standard banner — they stay quiet when your phone is silenced or a Focus is on. Examples: an algorithm error, a sensor expiration reminder, or a time-zone change being detected."
+            "state" : "translated",
+            "value" : "Pro běžná informační upozornění. Chovají se jako standardní oznámení – nevydávají zvuk, když je telefon ztišený nebo je zapnutý režim Soustředění. Příklady: chyba algoritmu, připomenutí konce životnosti senzoru nebo zjištěná změna časového pásma."
           }
         },
         "da" : {
@@ -144450,8 +144464,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "For situations that require prompt attention. These break through Silent Mode, Do Not Disturb, and any Focus you have enabled. Examples: a pump fault, an occlusion, or Trio not looping for too long. Heads up: if your build of Trio has Apple's Critical Alerts entitlement, iOS plays its own critical alert sound and the sound you picked for this alert category is ignored."
+            "state" : "translated",
+            "value" : "Pro situace vyžadující okamžitou pozornost. Tato upozornění se zobrazí a zazní i při zapnutém tichém režimu, režimu Nerušit nebo jiném režimu Soustředění. Příklady: porucha pumpy, ucpání kanyly nebo příliš dlouhá nečinnost smyčky Trio.\nUpozornění: Pokud má tvoje verze Tria oprávnění používat kritická upozornění Apple, iOS přehraje vlastní zvuk kritického upozornění a zvuk vybraný pro tuto kategorii se nepoužije."
           }
         },
         "da" : {
@@ -144580,8 +144594,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "For things you should know about soon, but not 'act right now'. These can break through banner suppression on the lock screen, but they still obey Silent Mode and Focus by default. Examples: reservoir running low, pod or patch expiring soon, or glucose data going stale."
+            "state" : "translated",
+            "value" : "Pro upozornění na situace, o kterých bys měl(a) brzy vědět, ale nevyžadují okamžitý zásah. Mohou se zobrazit na zamčené obrazovce i při potlačení běžných oznámení, ale standardně respektují tichý režim a režim Soustředění. Příklady: nízká hladina inzulínu v zásobníku, blížící se konec životnosti Podu nebo patche či zastaralé údaje o glykémii."
           }
         },
         "da" : {
@@ -144848,8 +144862,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Forcing loop…"
+            "state" : "translated",
+            "value" : "Vynucuji spuštění smyčky…"
           }
         },
         "da" : {
@@ -145109,8 +145123,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "forecast eventually"
+            "state" : "translated",
+            "value" : "předpovídaná výsledná glykémie"
           }
         },
         "da" : {
@@ -146829,8 +146843,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Frequency"
+            "state" : "translated",
+            "value" : "Frekvence"
           }
         },
         "da" : {
@@ -148273,8 +148287,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "General"
+            "state" : "translated",
+            "value" : "Obecné"
           }
         },
         "da" : {
@@ -148924,8 +148938,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "getting low"
+            "state" : "translated",
+            "value" : "glykémie klesá"
           }
         },
         "da" : {
@@ -149582,8 +149596,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Glucose %1$@."
+            "state" : "translated",
+            "value" : "Glykémie %1$@."
           }
         },
         "da" : {
@@ -149713,8 +149727,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Glucose Alarms"
+            "state" : "translated",
+            "value" : "Upozornění na glykémii"
           }
         },
         "da" : {
@@ -149844,8 +149858,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Glucose and forecast chart"
+            "state" : "translated",
+            "value" : "Graf glykémie a předpovědi"
           }
         },
         "da" : {
@@ -149975,8 +149989,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Glucose and Trend, no Delta"
+            "state" : "translated",
+            "value" : "Glykémie a trend bez změny hodnoty"
           }
         },
         "da" : {
@@ -150105,8 +150119,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Glucose App Badge"
+            "state" : "translated",
+            "value" : "Odznak aplikace s glykémií"
           }
         },
         "da" : {
@@ -150235,8 +150249,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Glucose Bobble"
+            "state" : "translated",
+            "value" : "Bublina glykémie"
           }
         },
         "da" : {
@@ -150365,8 +150379,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Glucose Bobble Options"
+            "state" : "translated",
+            "value" : "Nastavení bubliny glykémie"
           }
         },
         "da" : {
@@ -150756,8 +150770,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Glucose chart, no data"
+            "state" : "translated",
+            "value" : "Graf glykémie, žádná data"
           }
         },
         "da" : {
@@ -150887,8 +150901,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Glucose chart. Latest %1$@ %2$@."
+            "state" : "translated",
+            "value" : "Graf glykémie. Poslední hodnota %1$@ %2$@."
           }
         },
         "da" : {
@@ -151024,8 +151038,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Glucose chart. Latest %1$@ %2$@. Visible range %3$@ to %4$@."
+            "state" : "translated",
+            "value" : "Graf glykémie. Poslední hodnota %1$@ %2$@. Zobrazený rozsah od %3$@ do %4$@."
           }
         },
         "da" : {
@@ -151551,8 +151565,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Glucose Data Stale"
+            "state" : "translated",
+            "value" : "Zastaralá data glykémie"
           }
         },
         "da" : {
@@ -152210,8 +152224,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Glucose distribution by time of day chart"
+            "state" : "translated",
+            "value" : "Graf rozložení glykémie podle denní doby"
           }
         },
         "da" : {
@@ -152340,8 +152354,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Glucose Error"
+            "state" : "translated",
+            "value" : "Chyba glykémie"
           }
         },
         "da" : {
@@ -152600,8 +152614,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Glucose is stale for calibration"
+            "state" : "translated",
+            "value" : "Údaje o glykémii jsou pro kalibraci zastaralé"
           }
         },
         "da" : {
@@ -153127,8 +153141,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Glucose out of range: %@."
+            "state" : "translated",
+            "value" : "Glykémie mimo rozsah: %@."
           }
         },
         "da" : {
@@ -153257,8 +153271,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Glucose percentile chart"
+            "state" : "translated",
+            "value" : "Graf percentilů glykémie"
           }
         },
         "da" : {
@@ -154183,8 +154197,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Glucose target profile chart, 24 hours"
+            "state" : "translated",
+            "value" : "Graf cílových hodnot glykémie, 24 hodin"
           }
         },
         "da" : {
@@ -154964,8 +154978,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Glucose unavailable"
+            "state" : "translated",
+            "value" : "Glykémie není dostupná"
           }
         },
         "da" : {
@@ -155499,8 +155513,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Glucose, Trend, Delta"
+            "state" : "translated",
+            "value" : "Glykémie, trend, změna"
           }
         },
         "da" : {
@@ -156565,8 +156579,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "grams per unit"
+            "state" : "translated",
+            "value" : "gramů na jednotku"
           }
         },
         "da" : {
@@ -157347,8 +157361,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Handled by CGM App"
+            "state" : "translated",
+            "value" : "Upozornění zajišťuje aplikace CGM"
           }
         },
         "da" : {
@@ -158549,8 +158563,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Hey Trioneer, watch out!"
+            "state" : "translated",
+            "value" : "Pozor, používáš testovací verzi Trio!"
           }
         },
         "da" : {
@@ -159345,8 +159359,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Hide Statistics"
+            "state" : "translated",
+            "value" : "Skrýt statistiky"
           }
         },
         "da" : {
@@ -159476,8 +159490,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "high"
+            "state" : "translated",
+            "value" : "vysoká"
           }
         },
         "da" : {
@@ -160012,8 +160026,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "High Chimes"
+            "state" : "translated",
+            "value" : "Zvuky vysoké glykémie"
           }
         },
         "da" : {
@@ -161721,8 +161735,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Home Statistics Panel"
+            "state" : "translated",
+            "value" : "Panel statistik na úvodní obrazovce"
           }
         },
         "da" : {
@@ -162120,7 +162134,7 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
+            "state" : "translated",
             "value" : "Honk"
           }
         },
@@ -162389,8 +162403,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "hour"
+            "state" : "translated",
+            "value" : "hodina"
           }
         },
         "da" : {
@@ -163576,8 +163590,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "How to Return to Main"
+            "state" : "translated",
+            "value" : "Jak se vrátit na hlavní obrazovku"
           }
         },
         "da" : {
@@ -164228,8 +164242,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "I'm a Tester"
+            "state" : "translated",
+            "value" : "Jsem tester"
           }
         },
         "da" : {
@@ -169238,8 +169252,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "in progress"
+            "state" : "translated",
+            "value" : "probíhá"
           }
         },
         "da" : {
@@ -169369,8 +169383,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "in range"
+            "state" : "translated",
+            "value" : "v cílovém rozmezí"
           }
         },
         "da" : {
@@ -171206,8 +171220,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Initiating…"
+            "state" : "translated",
+            "value" : "Zahajuji…"
           }
         },
         "da" : {
@@ -171872,8 +171886,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Insulin Limit Reached"
+            "state" : "translated",
+            "value" : "Dosažen limit inzulínu"
           }
         },
         "da" : {
@@ -172002,8 +172016,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Insulin Limit Warning"
+            "state" : "translated",
+            "value" : "Upozornění na limit inzulínu"
           }
         },
         "da" : {
@@ -172132,8 +172146,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Insulin on board"
+            "state" : "translated",
+            "value" : "Aktivní inzulín"
           }
         },
         "da" : {
@@ -172263,8 +172277,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Insulin on Board (IOB)"
+            "state" : "translated",
+            "value" : "Aktivní inzulín (IOB)"
           }
         },
         "da" : {
@@ -173188,8 +173202,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Insulin Resume Reminder"
+            "state" : "translated",
+            "value" : "Připomenutí obnovení podávání inzulínu"
           }
         },
         "da" : {
@@ -173585,8 +173599,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Insulin sensitivity profile chart, 24 hours"
+            "state" : "translated",
+            "value" : "Graf citlivosti na inzulín, 24 hodin"
           }
         },
         "da" : {
@@ -176631,8 +176645,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "It can handle small gaps in data and ignores sensor error values. It needs 4 readings in a row, each arriving within 12 minutes of the one before it, to work properly. Only CGM readings are smoothed—manual entries are not changed."
+            "state" : "translated",
+            "value" : "Dokáže zpracovat krátké výpadky dat a ignoruje chybové hodnoty senzoru. Pro správnou funkci potřebuje 4 po sobě jdoucí měření, přičemž každé musí přijít nejpozději do 12 minut od předchozího. Vyhlazují se pouze hodnoty z CGM – ručně zadané hodnoty se nemění."
           }
         },
         "da" : {
@@ -177541,8 +177555,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Keep your finger down and slide to scrub along the curve; slide to either edge and the chart pans along with you."
+            "state" : "translated",
+            "value" : "Podrž prst na grafu a posouváním procházej křivku. Při posunutí k okraji se graf posune dál."
           }
         },
         "da" : {
@@ -178069,8 +178083,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "last device communication %@"
+            "state" : "translated",
+            "value" : "poslední komunikace se zařízením %@"
           }
         },
         "da" : {
@@ -178200,8 +178214,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "last loop %@"
+            "state" : "translated",
+            "value" : "poslední cyklus smyčky %@"
           }
         },
         "da" : {
@@ -178331,8 +178345,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "last loop delayed"
+            "state" : "translated",
+            "value" : "poslední cyklus smyčky má zpoždění"
           }
         },
         "da" : {
@@ -179127,8 +179141,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Last Updated"
+            "state" : "translated",
+            "value" : "Poslední aktualizace"
           }
         },
         "da" : {
@@ -179258,8 +179272,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "latest"
+            "state" : "translated",
+            "value" : "poslední"
           }
         },
         "da" : {
@@ -180299,8 +180313,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "less than a minute ago"
+            "state" : "translated",
+            "value" : "před méně než minutou"
           }
         },
         "da" : {
@@ -181904,8 +181918,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Limit with Safety Checks"
+            "state" : "translated",
+            "value" : "Omezit bezpečnostními kontrolami"
           }
         },
         "da" : {
@@ -183337,8 +183351,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "liter"
+            "state" : "translated",
+            "value" : "litr"
           }
         },
         "da" : {
@@ -184524,8 +184538,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Log carbs"
+            "state" : "translated",
+            "value" : "Zaznamenat sacharidy"
           }
         },
         "da" : {
@@ -184916,8 +184930,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Log carbs and enact bolus"
+            "state" : "translated",
+            "value" : "Zaznamenat sacharidy a podat bolus"
           }
         },
         "da" : {
@@ -186747,8 +186761,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Long-press the + button on the home screen to enact a quick-pick treatment."
+            "state" : "translated",
+            "value" : "Podržením tlačítka + na úvodní obrazovce otevřeš rychlou volbu záznamu léčby."
           }
         },
         "da" : {
@@ -187146,8 +187160,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "loop overdue"
+            "state" : "translated",
+            "value" : "cyklus smyčky má zpoždění"
           }
         },
         "da" : {
@@ -188067,8 +188081,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "looping normally"
+            "state" : "translated",
+            "value" : "smyčka pracuje normálně"
           }
         },
         "da" : {
@@ -188327,8 +188341,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Looping performance bar chart"
+            "state" : "translated",
+            "value" : "Sloupcový graf výkonu smyčky"
           }
         },
         "da" : {
@@ -188719,8 +188733,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "low"
+            "state" : "translated",
+            "value" : "nízká"
           }
         },
         "da" : {
@@ -189652,8 +189666,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Low Glucose Soon"
+            "state" : "translated",
+            "value" : "Brzy nízká glykémie"
           }
         },
         "da" : {
@@ -189783,8 +189797,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Low Glucose Suspend"
+            "state" : "translated",
+            "value" : "Pozastavení podávání při nízké glykémii"
           }
         },
         "da" : {
@@ -192158,8 +192172,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Manager Identifier"
+            "state" : "translated",
+            "value" : "Identifikátor správce"
           }
         },
         "da" : {
@@ -192548,7 +192562,15 @@
       }
     },
     "Manual basal %@" : {
-      "comment" : "Accessibility: manual temp basal rate the user set on the pump"
+      "comment" : "Accessibility: manual temp basal rate the user set on the pump",
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ruční bazál %@"
+          }
+        }
+      }
     },
     "manual entry" : {
       "comment" : "Accessibility: manually entered glucose",
@@ -192561,8 +192583,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "manual entry"
+            "state" : "translated",
+            "value" : "ruční zadání"
           }
         },
         "da" : {
@@ -192821,8 +192843,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Manual Temp Basal Active"
+            "state" : "translated",
+            "value" : "Ruční dočasný bazál je aktivní"
           }
         },
         "da" : {
@@ -193082,8 +193104,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "manual temporary basal running"
+            "state" : "translated",
+            "value" : "probíhá ručně nastavený dočasný bazál"
           }
         },
         "da" : {
@@ -193871,8 +193893,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Max"
+            "state" : "translated",
+            "value" : "Maximum"
           }
         },
         "da" : {
@@ -196509,8 +196531,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Max IOB is 0 U"
+            "state" : "translated",
+            "value" : "Maximální IOB je 0 j."
           }
         },
         "da" : {
@@ -199668,8 +199690,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Meal macronutrients bar chart"
+            "state" : "translated",
+            "value" : "Sloupcový graf živin v jídle"
           }
         },
         "da" : {
@@ -202304,8 +202326,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "milligrams"
+            "state" : "translated",
+            "value" : "miligramy"
           }
         },
         "da" : {
@@ -202435,8 +202457,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "milligrams per deciliter"
+            "state" : "translated",
+            "value" : "miligramy na decilitr"
           }
         },
         "da" : {
@@ -202566,8 +202588,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "milligrams per deciliter per unit"
+            "state" : "translated",
+            "value" : "miligramy na decilitr na jednotku"
           }
         },
         "da" : {
@@ -202697,8 +202719,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "millimoles"
+            "state" : "translated",
+            "value" : "milimoly"
           }
         },
         "da" : {
@@ -202828,8 +202850,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "millimoles per liter"
+            "state" : "translated",
+            "value" : "milimoly na litr"
           }
         },
         "da" : {
@@ -202959,8 +202981,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "millimoles per liter per unit"
+            "state" : "translated",
+            "value" : "milimoly na litr na jednotku"
           }
         },
         "da" : {
@@ -203221,8 +203243,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Min"
+            "state" : "translated",
+            "value" : "Minimum"
           }
         },
         "da" : {
@@ -204141,8 +204163,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Minimal"
+            "state" : "translated",
+            "value" : "Minimální"
           }
         },
         "da" : {
@@ -205610,8 +205632,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Missing required inputs; cannot determine basal."
+            "state" : "translated",
+            "value" : "Chybí požadované údaje; nelze určit bazální dávku."
           }
         },
         "da" : {
@@ -206804,7 +206826,7 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
+            "state" : "translated",
             "value" : "Mood Synth"
           }
         },
@@ -206934,8 +206956,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "More information"
+            "state" : "translated",
+            "value" : "Více informací"
           }
         },
         "da" : {
@@ -207064,8 +207086,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "More information about %@"
+            "state" : "translated",
+            "value" : "Více informací o %@"
           }
         },
         "da" : {
@@ -207461,8 +207483,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Mute Trio Alarms"
+            "state" : "translated",
+            "value" : "Ztlumit upozornění Tria"
           }
         },
         "da" : {
@@ -207991,8 +208013,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Neither the carbs nor the bolus could be saved. Please try again."
+            "state" : "translated",
+            "value" : "Nepodařilo se uložit sacharidy ani bolus. Zkus to znovu."
           }
         },
         "da" : {
@@ -208512,8 +208534,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "New Release v%@"
+            "state" : "translated",
+            "value" : "Nová verze v%@"
           }
         },
         "da" : {
@@ -208910,8 +208932,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Next field"
+            "state" : "translated",
+            "value" : "Další pole"
           }
         },
         "da" : {
@@ -209041,8 +209063,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Night only"
+            "state" : "translated",
+            "value" : "Pouze v noci"
           }
         },
         "da" : {
@@ -209172,8 +209194,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Night Starts"
+            "state" : "translated",
+            "value" : "Začátek noci"
           }
         },
         "da" : {
@@ -209831,8 +209853,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Nightscout setup and unit and pump model selection are all complete."
+            "state" : "translated",
+            "value" : "Nastavení Nightscoutu, jednotek i modelu pumpy je dokončeno."
           }
         },
         "da" : {
@@ -210613,8 +210635,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "No Bolus, Log Carbs"
+            "state" : "translated",
+            "value" : "Bez bolusu, zaznamenat sacharidy"
           }
         },
         "da" : {
@@ -211538,8 +211560,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "No glucose delta (flat readings); cannot determine trend."
+            "state" : "translated",
+            "value" : "Glykémie se nemění (plochý trend); nelze určit trend."
           }
         },
         "da" : {
@@ -211928,8 +211950,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "No glucose status; cannot determine basal."
+            "state" : "translated",
+            "value" : "Chybí stav glykémie; nelze určit bazální dávku."
           }
         },
         "da" : {
@@ -212058,8 +212080,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "No IOB data available; cannot determine basal."
+            "state" : "translated",
+            "value" : "Nejsou dostupné údaje IOB; nelze určit bazální dávku."
           }
         },
         "da" : {
@@ -212983,8 +213005,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "No profile; cannot determine basal."
+            "state" : "translated",
+            "value" : "Chybí profil; nelze určit bazální dávku."
           }
         },
         "da" : {
@@ -213113,8 +213135,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "No recent determination."
+            "state" : "translated",
+            "value" : "Zatím žádné aktuální rozhodnutí."
           }
         },
         "da" : {
@@ -213243,8 +213265,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "No Recent Glucose"
+            "state" : "translated",
+            "value" : "Žádné nedávné hodnoty glykémie"
           }
         },
         "da" : {
@@ -214308,8 +214330,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "No treatment history yet"
+            "state" : "translated",
+            "value" : "Zatím žádná historie záznamů léčby"
           }
         },
         "da" : {
@@ -214438,8 +214460,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "No URL available"
+            "state" : "translated",
+            "value" : "Není dostupná adresa URL"
           }
         },
         "da" : {
@@ -216039,8 +216061,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "not complete"
+            "state" : "translated",
+            "value" : "nedokončeno"
           }
         },
         "da" : {
@@ -216170,8 +216192,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "not connected"
+            "state" : "translated",
+            "value" : "nepřipojeno"
           }
         },
         "da" : {
@@ -216431,8 +216453,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "not dosing"
+            "state" : "translated",
+            "value" : "nepodává inzulín"
           }
         },
         "da" : {
@@ -216692,8 +216714,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "not looping"
+            "state" : "translated",
+            "value" : "smyčka nepracuje"
           }
         },
         "da" : {
@@ -217090,8 +217112,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Not selected"
+            "state" : "translated",
+            "value" : "Nevybráno"
           }
         },
         "da" : {
@@ -220079,7 +220101,14 @@
       }
     },
     "Notes carry the state name the CGM itself uses, such as sensorFailed or warmup. Each state is noted once, and a state that returns after usable readings resume is noted again." : {
-
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Poznámky obsahují názvy stavů používané samotným CGM, například sensorFailed nebo warmup. Každý stav se zaznamená jednou. Pokud se po obnovení použitelných měření znovu objeví, zaznamená se znovu."
+          }
+        }
+      }
     },
     "Nothing is currently running." : {
       "comment" : "No active adjustment to cancel",
@@ -220092,8 +220121,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Nothing is currently running."
+            "state" : "translated",
+            "value" : "Momentálně nic neprobíhá."
           }
         },
         "da" : {
@@ -220360,8 +220389,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Nothing Was Saved"
+            "state" : "translated",
+            "value" : "Nic se neuložilo"
           }
         },
         "da" : {
@@ -221018,8 +221047,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Notifications Disabled"
+            "state" : "translated",
+            "value" : "Oznámení jsou vypnutá"
           }
         },
         "da" : {
@@ -221546,8 +221575,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "now"
+            "state" : "translated",
+            "value" : "nyní"
           }
         },
         "da" : {
@@ -222343,8 +222372,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Occlusion"
+            "state" : "translated",
+            "value" : "Okluze"
           }
         },
         "da" : {
@@ -223263,8 +223292,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Once a day (or after a new build is installed), Trio sends a small JSON object to a self-hosted endpoint maintained by the Trio team. No third-party analytics service is involved."
+            "state" : "translated",
+            "value" : "Jednou denně (nebo po instalaci nového sestavení) Trio odešle malý objekt JSON na server provozovaný týmem Trio. Nepoužívá se žádná analytická služba třetí strany."
           }
         },
         "da" : {
@@ -223523,8 +223552,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Once every 24 hours while the app is running, plus once after installing a new build."
+            "state" : "translated",
+            "value" : "Jednou za 24 hodin při spuštěné aplikaci a jednou po instalaci nové verze."
           }
         },
         "da" : {
@@ -224181,8 +224210,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Only shown for the Glucose Bobble style, which replaces Display Values, Ring Settings, and Font Settings:"
+            "state" : "translated",
+            "value" : "Zobrazuje se pouze pro styl Bublina glykémie, který nahrazuje nastavení zobrazených hodnot, prstence a písma:"
           }
         },
         "da" : {
@@ -224701,8 +224730,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Open failed"
+            "state" : "translated",
+            "value" : "Otevření se nezdařilo"
           }
         },
         "da" : {
@@ -225093,8 +225122,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Open Loop"
+            "state" : "translated",
+            "value" : "Otevřená smyčka"
           }
         },
         "da" : {
@@ -226033,8 +226062,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Opens a picker to change the target"
+            "state" : "translated",
+            "value" : "Otevře výběr cílové hodnoty"
           }
         },
         "da" : {
@@ -226164,8 +226193,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Opens a picker to change the value"
+            "state" : "translated",
+            "value" : "Otevře výběr hodnoty"
           }
         },
         "da" : {
@@ -226295,8 +226324,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Opens a picker to change this limit"
+            "state" : "translated",
+            "value" : "Otevře výběr tohoto limitu"
           }
         },
         "da" : {
@@ -226426,8 +226455,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Opens a picker to change this value"
+            "state" : "translated",
+            "value" : "Otevře výběr této hodnoty"
           }
         },
         "da" : {
@@ -226557,8 +226586,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Opens a picker to edit this entry"
+            "state" : "translated",
+            "value" : "Otevře úpravu tohoto záznamu"
           }
         },
         "da" : {
@@ -226688,8 +226717,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Opens adjustments"
+            "state" : "translated",
+            "value" : "Otevře nastavení úprav"
           }
         },
         "da" : {
@@ -226819,8 +226848,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Opens loop status"
+            "state" : "translated",
+            "value" : "Otevře stav smyčky"
           }
         },
         "da" : {
@@ -226950,8 +226979,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Opens pump settings"
+            "state" : "translated",
+            "value" : "Otevře nastavení pumpy"
           }
         },
         "da" : {
@@ -227081,8 +227110,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Opens pump setup"
+            "state" : "translated",
+            "value" : "Otevře nastavení pumpy"
           }
         },
         "da" : {
@@ -227212,8 +227241,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Opens snooze options"
+            "state" : "translated",
+            "value" : "Otevře možnosti odložení upozornění"
           }
         },
         "da" : {
@@ -227342,8 +227371,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Opt out"
+            "state" : "translated",
+            "value" : "Nepovolovat sdílení"
           }
         },
         "da" : {
@@ -227473,8 +227502,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Optionally sync with Nightscout and enter essentials."
+            "state" : "translated",
+            "value" : "Volitelně připoj Nightscout a zadej základní údaje."
           }
         },
         "da" : {
@@ -228001,8 +228030,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Other Notifications"
+            "state" : "translated",
+            "value" : "Ostatní oznámení"
           }
         },
         "da" : {
@@ -228132,8 +228161,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Other Sources"
+            "state" : "translated",
+            "value" : "Ostatní zdroje"
           }
         },
         "da" : {
@@ -229844,8 +229873,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Override Silence & Focus Mode"
+            "state" : "translated",
+            "value" : "Obejít tichý režim a soustředění"
           }
         },
         "da" : {
@@ -230640,8 +230669,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Overrides Focus"
+            "state" : "translated",
+            "value" : "Obchází režim soustředění"
           }
         },
         "da" : {
@@ -230770,8 +230799,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Overrides Silence & Focus Mode. For situations requiring immediate attention."
+            "state" : "translated",
+            "value" : "Obchází tichý režim a soustředění. Pro situace vyžadující okamžitou pozornost."
           }
         },
         "da" : {
@@ -231826,8 +231855,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Pairing Failed"
+            "state" : "translated",
+            "value" : "Párování se nezdařilo"
           }
         },
         "da" : {
@@ -232093,8 +232122,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Pans the chart through time. Flick and let go to keep it gliding."
+            "state" : "translated",
+            "value" : "Posouvá graf v čase. Rychlým přejetím a uvolněním se graf posouvá dál."
           }
         },
         "da" : {
@@ -233173,8 +233202,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "per"
+            "state" : "translated",
+            "value" : "na"
           }
         },
         "da" : {
@@ -233304,8 +233333,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "percent"
+            "state" : "translated",
+            "value" : "procent"
           }
         },
         "da" : {
@@ -235147,8 +235176,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Pick a duration to mute every Trio alarm. Critical alerts (e.g. occlusion, urgent low) still pierce the snooze."
+            "state" : "translated",
+            "value" : "Vyber dobu ztlumení všech upozornění Tria. Kritická upozornění (např. okluze nebo kriticky nízká glykémie) zůstanou aktivní."
           }
         },
         "da" : {
@@ -235407,8 +235436,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Pierces banner suppression but obeys Silence & Focus Mode by default."
+            "state" : "translated",
+            "value" : "Prolomí potlačení bannerů, ale standardně respektuje tichý režim a soustředění."
           }
         },
         "da" : {
@@ -235537,8 +235566,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Pinch"
+            "state" : "translated",
+            "value" : "Stažení prsty"
           }
         },
         "da" : {
@@ -235668,8 +235697,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Play preview"
+            "state" : "translated",
+            "value" : "Přehrát ukázku"
           }
         },
         "da" : {
@@ -235798,8 +235827,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Play Sound"
+            "state" : "translated",
+            "value" : "Přehrát zvuk"
           }
         },
         "da" : {
@@ -237389,8 +237418,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Pod expiration"
+            "state" : "translated",
+            "value" : "Vypršení platnosti podu"
           }
         },
         "da" : {
@@ -238704,8 +238733,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Press and Hold"
+            "state" : "translated",
+            "value" : "Stisknout a podržet"
           }
         },
         "da" : {
@@ -238964,8 +238993,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Previous field"
+            "state" : "translated",
+            "value" : "Předchozí pole"
           }
         },
         "da" : {
@@ -239233,8 +239262,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Previous Versions"
+            "state" : "translated",
+            "value" : "Předchozí verze"
           }
         },
         "da" : {
@@ -239493,8 +239522,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Privacy"
+            "state" : "translated",
+            "value" : "Soukromí"
           }
         },
         "da" : {
@@ -239623,8 +239652,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Privacy details"
+            "state" : "translated",
+            "value" : "Podrobnosti o soukromí"
           }
         },
         "da" : {
@@ -241599,8 +241628,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Pull down to force loop"
+            "state" : "translated",
+            "value" : "Tažením dolů vynutíš cyklus smyčky"
           }
         },
         "da" : {
@@ -241866,8 +241895,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Pump battery"
+            "state" : "translated",
+            "value" : "Baterie pumpy"
           }
         },
         "da" : {
@@ -241996,8 +242025,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Pump Battery Empty"
+            "state" : "translated",
+            "value" : "Baterie pumpy je vybitá"
           }
         },
         "da" : {
@@ -242126,8 +242155,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Pump Battery Low"
+            "state" : "translated",
+            "value" : "Nízký stav baterie pumpy"
           }
         },
         "da" : {
@@ -242256,8 +242285,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Pump clock differs from phone. Tap to review."
+            "state" : "translated",
+            "value" : "Čas pumpy se liší od telefonu. Klepnutím zobrazíš podrobnosti."
           }
         },
         "da" : {
@@ -242783,8 +242812,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Pump Fault"
+            "state" : "translated",
+            "value" : "Porucha pumpy"
           }
         },
         "da" : {
@@ -244237,8 +244266,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Pump State Error"
+            "state" : "translated",
+            "value" : "Chyba stavu pumpy"
           }
         },
         "da" : {
@@ -244757,8 +244786,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Purple = Above Range"
+            "state" : "translated",
+            "value" : "Fialová = nad cílovým rozmezím"
           }
         },
         "da" : {
@@ -245668,8 +245697,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Quick Pick Treatments"
+            "state" : "translated",
+            "value" : "Rychlá volba záznamů léčby"
           }
         },
         "da" : {
@@ -245799,8 +245828,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Quick-Pick Treatments"
+            "state" : "translated",
+            "value" : "Rychlá volba záznamů léčby"
           }
         },
         "da" : {
@@ -245930,8 +245959,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Quick-Pick Treatments learns from your manual boluses and carb entries over time. Once you've logged a few, it will suggest amounts based on what you typically enter at this time of day."
+            "state" : "translated",
+            "value" : "Rychlý výběr záznamů se postupně učí z ručně zadaných bolusů a sacharidů. Po několika záznamech začne navrhovat množství podle toho, co obvykle zadáváš v tuto denní dobu."
           }
         },
         "da" : {
@@ -246061,8 +246090,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Quick-Pick Treatments looks at your manual boluses and carb entries from the past 90 days and suggests the amounts you most commonly enter at this time of day.\n\nIt gives more weight to entries from similar times of day, and treats weekdays and weekends separately. Older entries gradually count less.\n\nTap a bolus amount, a carb amount, or both, then slide to confirm.\n\nFor calculator or recommendations, use the Treatments View."
+            "state" : "translated",
+            "value" : "Rychlý výběr záznamů vychází z ručně zadaných bolusů a sacharidů za posledních 90 dní a navrhuje množství, která v tuto denní dobu zadáváš nejčastěji.\n\nVětší váhu mají záznamy z podobné denní doby. Pracovní dny a víkendy se posuzují odděleně a starší záznamy mají postupně menší váhu.\n\nKlepni na množství bolusu, sacharidů nebo na obojí a potvrď posunutím.\n\nPro výpočet nebo doporučení použij obrazovku Záznamy."
           }
         },
         "da" : {
@@ -247499,8 +247528,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Read the full release notes"
+            "state" : "translated",
+            "value" : "Přečíst celé poznámky k vydání"
           }
         },
         "da" : {
@@ -249344,8 +249373,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Recommended to always override silence and Focus mode."
+            "state" : "translated",
+            "value" : "Doporučuje se vždy obejít tichý režim a soustředění."
           }
         },
         "da" : {
@@ -250256,8 +250285,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Release Notes"
+            "state" : "translated",
+            "value" : "Poznámky k vydání"
           }
         },
         "da" : {
@@ -251430,8 +251459,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Remove one serving"
+            "state" : "translated",
+            "value" : "Odebrat jednu porci"
           }
         },
         "da" : {
@@ -251560,8 +251589,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Remove widget"
+            "state" : "translated",
+            "value" : "Odebrat widget"
           }
         },
         "da" : {
@@ -251821,8 +251850,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Replace CGM Sensor"
+            "state" : "translated",
+            "value" : "Vyměnit senzor CGM"
           }
         },
         "da" : {
@@ -252333,7 +252362,14 @@
       }
     },
     "Requires Allow Uploading to Nightscout. Supported for Dexcom G6 and G7." : {
-
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vyžaduje zapnutou možnost „Povolit nahrávání do Nightscoutu“. Podporováno pro Dexcom G6 a G7."
+          }
+        }
+      }
     },
     "Reservoir" : {
       "localizations" : {
@@ -252345,8 +252381,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Reservoir"
+            "state" : "translated",
+            "value" : "Zásobník"
           }
         },
         "da" : {
@@ -252475,8 +252511,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Reservoir Empty"
+            "state" : "translated",
+            "value" : "Zásobník je prázdný"
           }
         },
         "da" : {
@@ -252735,8 +252771,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Reservoir Low"
+            "state" : "translated",
+            "value" : "Nízká hladina v zásobníku"
           }
         },
         "da" : {
@@ -252865,8 +252901,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Reset and retry send"
+            "state" : "translated",
+            "value" : "Resetovat a zkusit odeslat znovu"
           }
         },
         "da" : {
@@ -252995,8 +253031,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Reset App Attest state"
+            "state" : "translated",
+            "value" : "Resetovat stav App Attest"
           }
         },
         "da" : {
@@ -253125,8 +253161,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Reset App Attest state?"
+            "state" : "translated",
+            "value" : "Resetovat stav App Attest?"
           }
         },
         "da" : {
@@ -253516,8 +253552,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Rest a finger on the chart to inspect a single reading with its IOB and COB."
+            "state" : "translated",
+            "value" : "Přidržením prstu na grafu zobrazíš konkrétní měření včetně IOB a COB."
           }
         },
         "da" : {
@@ -255110,8 +255146,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "RileyLink Battery Low"
+            "state" : "translated",
+            "value" : "Nízký stav baterie RileyLink"
           }
         },
         "da" : {
@@ -255761,8 +255797,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "rising"
+            "state" : "translated",
+            "value" : "stoupá"
           }
         },
         "da" : {
@@ -255892,8 +255928,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "rising quickly"
+            "state" : "translated",
+            "value" : "rychle stoupá"
           }
         },
         "da" : {
@@ -256023,8 +256059,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "rising slowly"
+            "state" : "translated",
+            "value" : "pomalu stoupá"
           }
         },
         "da" : {
@@ -258549,8 +258585,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Scenario"
+            "state" : "translated",
+            "value" : "Scénář"
           }
         },
         "da" : {
@@ -260138,8 +260174,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "See what's new in this version."
+            "state" : "translated",
+            "value" : "Podívej se, co je v této verzi nového."
           }
         },
         "da" : {
@@ -261446,8 +261482,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Selected"
+            "state" : "translated",
+            "value" : "Vybráno"
           }
         },
         "da" : {
@@ -264113,8 +264149,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Sensor Lifecycle Scenario"
+            "state" : "translated",
+            "value" : "Scénář životního cyklu senzoru"
           }
         },
         "da" : {
@@ -265841,8 +265877,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Set low and high glucose values for the main screen, watch app, live activity, and contact image colors."
+            "state" : "translated",
+            "value" : "Nastav nízkou a vysokou glykémii pro barvy na hlavní obrazovce, hodinkách, živé aktivitě a obrázku kontaktu."
           }
         },
         "da" : {
@@ -267181,7 +267217,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nastavení & Konfigurace"
+            "value" : "Nastavení a konfigurace"
           }
         },
         "da" : {
@@ -267447,8 +267483,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Setup Incomplete"
+            "state" : "translated",
+            "value" : "Nastavení není dokončeno"
           }
         },
         "da" : {
@@ -267707,8 +267743,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Share anonymous crash reports + usage data."
+            "state" : "translated",
+            "value" : "Sdílet anonymní hlášení o pádech a údaje o používání."
           }
         },
         "da" : {
@@ -267840,7 +267876,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sdílet log"
+            "value" : "Sdílet záznamy"
           }
         },
         "da" : {
@@ -267976,7 +268012,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sdílet log"
+            "value" : "Sdílet záznamy"
           }
         },
         "da" : {
@@ -268105,8 +268141,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Share only crash reports — no usage data."
+            "state" : "translated",
+            "value" : "Sdílet pouze hlášení o pádech, bez údajů o používání."
           }
         },
         "da" : {
@@ -269146,8 +269182,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Show Delta"
+            "state" : "translated",
+            "value" : "Zobrazit změnu glykémie"
           }
         },
         "da" : {
@@ -269277,8 +269313,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Show forecast on Watch"
+            "state" : "translated",
+            "value" : "Zobrazit předpověď na hodinkách"
           }
         },
         "da" : {
@@ -269408,8 +269444,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Show Forecast on Watch"
+            "state" : "translated",
+            "value" : "Zobrazit předpověď na hodinkách"
           }
         },
         "da" : {
@@ -270334,8 +270370,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Show Minutes Since Reading"
+            "state" : "translated",
+            "value" : "Zobrazit minuty od měření"
           }
         },
         "da" : {
@@ -271115,8 +271151,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Shows forecast on the Apple Watch"
+            "state" : "translated",
+            "value" : "Zobrazuje předpověď na Apple Watch"
           }
         },
         "da" : {
@@ -272416,8 +272452,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Simulator"
+            "state" : "translated",
+            "value" : "Simulátor"
           }
         },
         "da" : {
@@ -273207,8 +273243,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Slide to Confirm"
+            "state" : "translated",
+            "value" : "Posunutím potvrdit"
           }
         },
         "da" : {
@@ -273338,8 +273374,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Slide to Enact"
+            "state" : "translated",
+            "value" : "Posunutím podat"
           }
         },
         "da" : {
@@ -273469,8 +273505,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Slide to Log"
+            "state" : "translated",
+            "value" : "Posunutím zaznamenat"
           }
         },
         "da" : {
@@ -273600,8 +273636,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Slide to Log and Enact"
+            "state" : "translated",
+            "value" : "Posunutím zaznamenat a podat"
           }
         },
         "da" : {
@@ -276236,8 +276272,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Snooze"
+            "state" : "translated",
+            "value" : "Odložit upozornění"
           }
         },
         "da" : {
@@ -276366,8 +276402,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Snooze (15 min)"
+            "state" : "translated",
+            "value" : "Odložit upozornění (15 min)"
           }
         },
         "da" : {
@@ -276497,8 +276533,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Snooze 1 hr"
+            "state" : "translated",
+            "value" : "Odložit o 1 hodinu"
           }
         },
         "da" : {
@@ -276628,8 +276664,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Snooze 3 hrs"
+            "state" : "translated",
+            "value" : "Odložit o 3 hodiny"
           }
         },
         "da" : {
@@ -276759,8 +276795,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Snooze 6 hrs"
+            "state" : "translated",
+            "value" : "Odložit o 6 hodin"
           }
         },
         "da" : {
@@ -276890,8 +276926,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Snooze 15 min"
+            "state" : "translated",
+            "value" : "Odložit o 15 minut"
           }
         },
         "da" : {
@@ -277021,8 +277057,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Snooze alerts"
+            "state" : "translated",
+            "value" : "Odložit upozornění"
           }
         },
         "da" : {
@@ -277281,8 +277317,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Snooze all (15 min)"
+            "state" : "translated",
+            "value" : "Odložit všechna upozornění (15 min)"
           }
         },
         "da" : {
@@ -277411,8 +277447,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Snooze All Alarms"
+            "state" : "translated",
+            "value" : "Odložit všechna upozornění"
           }
         },
         "da" : {
@@ -277678,8 +277714,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Snoozed until %@"
+            "state" : "translated",
+            "value" : "Odloženo do %@"
           }
         },
         "da" : {
@@ -277809,8 +277845,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "snoozed, %d minutes remaining"
+            "state" : "translated",
+            "value" : "odloženo, zbývá %d minut"
           }
         },
         "da" : {
@@ -278596,8 +278632,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Sound off"
+            "state" : "translated",
+            "value" : "Zvuk vypnut"
           }
         },
         "da" : {
@@ -278726,8 +278762,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Sound on"
+            "state" : "translated",
+            "value" : "Zvuk zapnut"
           }
         },
         "da" : {
@@ -279117,7 +279153,7 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
+            "state" : "translated",
             "value" : "Spring"
           }
         },
@@ -282158,8 +282194,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "steady"
+            "state" : "translated",
+            "value" : "stabilní"
           }
         },
         "da" : {
@@ -282425,8 +282461,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Steps through the zoom presets — 6, 12 and 24 hours — keeping the right-hand edge of the window where it is."
+            "state" : "translated",
+            "value" : "Přepíná předvolby přiblížení 6, 12 a 24 hodin, přičemž pravý okraj grafu zůstává na místě."
           }
         },
         "da" : {
@@ -282815,8 +282851,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Stop adjustment"
+            "state" : "translated",
+            "value" : "Zastavit úpravu"
           }
         },
         "da" : {
@@ -283205,8 +283241,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Stop override"
+            "state" : "translated",
+            "value" : "Ukončit přepsání"
           }
         },
         "da" : {
@@ -283466,8 +283502,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Stop preview"
+            "state" : "translated",
+            "value" : "Zastavit ukázku"
           }
         },
         "da" : {
@@ -283597,8 +283633,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Stop temp target"
+            "state" : "translated",
+            "value" : "Ukončit dočasný cíl"
           }
         },
         "da" : {
@@ -284118,8 +284154,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Stop Trio Alarm"
+            "state" : "translated",
+            "value" : "Zastavit upozornění Tria"
           }
         },
         "da" : {
@@ -286611,8 +286647,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Suspend In Progress"
+            "state" : "translated",
+            "value" : "Probíhá pozastavení podávání"
           }
         },
         "da" : {
@@ -287122,7 +287158,15 @@
       }
     },
     "Suspended" : {
-      "comment" : "Basal delivery suspended on the pump"
+      "comment" : "Basal delivery suspended on the pump",
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pozastaveno"
+          }
+        }
+      }
     },
     "Suspending insulin delivery..." : {
       "comment" : "Text for suspend resume button when insulin delivery is suspending",
@@ -287532,8 +287576,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Swipe left to end snooze."
+            "state" : "translated",
+            "value" : "Přejetím doleva ukončíš odložení upozornění."
           }
         },
         "da" : {
@@ -288054,7 +288098,7 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
+            "state" : "translated",
             "value" : "Synth"
           }
         },
@@ -288705,8 +288749,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Tap a bolus amount, a carb amount, or both, then slide to confirm. Face ID or Touch ID is always required before a bolus is enacted."
+            "state" : "translated",
+            "value" : "Vyber množství bolusu, sacharidů nebo obojí a potvrď posunutím. Před podáním bolusu je vždy nutné ověření Face ID nebo Touch ID."
           }
         },
         "da" : {
@@ -289615,8 +289659,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Tap to add a fingerstick reading."
+            "state" : "translated",
+            "value" : "Klepnutím přidáš hodnotu z glukometru."
           }
         },
         "da" : {
@@ -293592,8 +293636,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "The app Garmin Connect must be installed to use Trio.\nGo to the App Store to download it."
+            "state" : "translated",
+            "value" : "Pro používání Tria musí být nainstalovaná aplikace Garmin Connect.\nStáhni ji z App Storu."
           }
         },
         "da" : {
@@ -294113,8 +294157,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "The bolus was enacted, but the carbs could not be logged. Please log them manually."
+            "state" : "translated",
+            "value" : "Bolus byl podán, ale sacharidy se nepodařilo zaznamenat. Zaznamenej je ručně."
           }
         },
         "da" : {
@@ -294244,8 +294288,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "The carbs could not be logged. Please try again."
+            "state" : "translated",
+            "value" : "Sacharidy se nepodařilo zaznamenat. Zkus to znovu."
           }
         },
         "da" : {
@@ -297777,8 +297821,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "The Night window runs from 'Night Starts' back around to 'Day Starts' — so by default, Night covers %1$@ through %2$@ the next morning."
+            "state" : "translated",
+            "value" : "Noční časové okno trvá od „Začátku noci“ do následujícího „Začátku dne“. Ve výchozím nastavení tedy noc trvá od %1$@ do %2$@ následujícího rána."
           }
         },
         "da" : {
@@ -300653,8 +300697,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "These alarms are silenced because the %@ app handles CGM alerts. To have Trio notify you instead, turn off \"Use CGM App Alerts\" below."
+            "state" : "translated",
+            "value" : "Tato upozornění jsou ztlumená, protože je zajišťuje aplikace %@. Pokud je má zobrazovat Trio, vypni níže „Používat upozornění aplikace CGM“. "
           }
         },
         "da" : {
@@ -300783,8 +300827,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "These alarms are silenced because the CGM app handles them. To have Trio notify you instead, turn off \"Use CGM App Alerts\" below."
+            "state" : "translated",
+            "value" : "Tato upozornění jsou ztlumená, protože je zajišťuje aplikace CGM. Pokud je má zobrazovat Trio, vypni níže „Používat upozornění aplikace CGM“."
           }
         },
         "da" : {
@@ -300913,8 +300957,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "These thresholds drive the chart band colors, statistics in-range buckets, Live Activity colors, and Contact Image colors."
+            "state" : "translated",
+            "value" : "Tyto prahové hodnoty určují barvy pásem grafu, statistiky času v rozmezí, barvy živé aktivity a obrázku kontaktu."
           }
         },
         "da" : {
@@ -301043,8 +301087,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "These two times define the Day and Night windows. Each alarm's Active setting picks one — Day & Night, Day only, or Night only — and only fires when that window is current."
+            "state" : "translated",
+            "value" : "Tyto dva časy určují denní a noční období. U každého alarmu lze v nastavení Aktivní vybrat „Den a noc“, „Pouze den“ nebo „Pouze noc“. Alarm se spustí jen v příslušném období."
           }
         },
         "da" : {
@@ -301174,8 +301218,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "These windows are shared between Glucose Alarms and Device Alarms."
+            "state" : "translated",
+            "value" : "Tato časová okna jsou společná pro upozornění na glykémii a zařízení."
           }
         },
         "da" : {
@@ -305812,8 +305856,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "This is the development version of Trio, built from the dev branch.\n\nAny updates on this branch may contain new, lightly tested features, and may be unsafe. If you are not a tester, please do not use this branch, and switch to main."
+            "state" : "translated",
+            "value" : "Toto je vývojová verze aplikace Trio sestavená z větve dev.\n\nAktualizace v této větvi mohou obsahovat nové, pouze částečně otestované funkce, které nemusí být bezpečné. Pokud nejsi tester, tuto větev nepoužívej a přejdi na hlavní větev."
           }
         },
         "da" : {
@@ -309353,8 +309397,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "This version of Trio was built from '%@', not the released main branch.\n\nAny updates on this branch may contain new, lightly tested features, and may be unsafe. If you are not a tester, please do not use this branch, and switch to main."
+            "state" : "translated",
+            "value" : "Tato verze aplikace Trio byla sestavena z větve '%@', nikoli z vydané hlavní větve.\n\nAktualizace v této větvi mohou obsahovat nové, pouze částečně otestované funkce, které nemusí být bezpečné. Pokud nejsi tester, tuto větev nepoužívej a přejdi na hlavní větev."
           }
         },
         "da" : {
@@ -310800,8 +310844,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Time in Range"
+            "state" : "translated",
+            "value" : "Čas v cílovém rozmezí"
           }
         },
         "da" : {
@@ -310930,8 +310974,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Time in range distribution chart"
+            "state" : "translated",
+            "value" : "Graf rozložení času v cílovém rozmezí"
           }
         },
         "da" : {
@@ -311719,8 +311763,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "time unknown"
+            "state" : "translated",
+            "value" : "čas není znám"
           }
         },
         "da" : {
@@ -311849,8 +311893,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Time-Sensitive"
+            "state" : "translated",
+            "value" : "Časově citlivé"
           }
         },
         "da" : {
@@ -313409,8 +313453,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "To configure when alarms fire (urgent low / low / high / forecasted low), open Glucose Alarms."
+            "state" : "translated",
+            "value" : "Chceš-li nastavit, kdy se spouštějí upozornění (kriticky nízká, nízká, vysoká nebo předpovězená nízká glykémie), otevři Upozornění na glykémii."
           }
         },
         "da" : {
@@ -314971,8 +315015,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "today"
+            "state" : "translated",
+            "value" : "dnes"
           }
         },
         "da" : {
@@ -315239,8 +315283,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Today's Average"
+            "state" : "translated",
+            "value" : "Dnešní průměr"
           }
         },
         "da" : {
@@ -315370,8 +315414,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Today's Averages"
+            "state" : "translated",
+            "value" : "Dnešní průměry"
           }
         },
         "da" : {
@@ -315502,8 +315546,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Today's Treatments"
+            "state" : "translated",
+            "value" : "Dnešní záznamy léčby"
           }
         },
         "da" : {
@@ -315763,8 +315807,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Tone"
+            "state" : "translated",
+            "value" : "Zvuk"
           }
         },
         "da" : {
@@ -316553,8 +316597,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Total daily dose bar chart"
+            "state" : "translated",
+            "value" : "Sloupcový graf celkové denní dávky"
           }
         },
         "da" : {
@@ -317890,8 +317934,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Transparent"
+            "state" : "translated",
+            "value" : "Průhledné"
           }
         },
         "da" : {
@@ -318418,7 +318462,7 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
+            "state" : "translated",
             "value" : "Trill"
           }
         },
@@ -318678,8 +318722,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Trio adjusts your insulin automatically."
+            "state" : "translated",
+            "value" : "Trio automaticky upravuje podávání inzulínu."
           }
         },
         "da" : {
@@ -319328,8 +319372,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Trio checks your glucose every five minutes and changes your insulin for you. You need a working CGM and a connected pump."
+            "state" : "translated",
+            "value" : "Trio kontroluje glykémii každých pět minut a podle ní upravuje podávání inzulínu. Je potřeba funkční CGM a připojená pumpa."
           }
         },
         "da" : {
@@ -319589,7 +319633,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Trio konfigurace"
+            "value" : "Konfigurace Tria"
           }
         },
         "da" : {
@@ -319849,8 +319893,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Trio could not communicate with the pump. Check the pump and try again."
+            "state" : "translated",
+            "value" : "Triu se nepodařilo komunikovat s pumpou. Zkontroluj pumpu a zkus to znovu."
           }
         },
         "da" : {
@@ -320240,7 +320284,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Trio dokumentace"
+            "value" : "Dokumentace Tria"
           }
         },
         "da" : {
@@ -320369,8 +320413,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Trio does not collect any health related data, e.g. glucose readings, insulin rates or doses, meal data, therapy setting values, or similar."
+            "state" : "translated",
+            "value" : "Trio neshromažďuje žádné zdravotní údaje, například naměřenou glykémii, rychlost či dávky podávání inzulínu, údaje o jídle ani nastavení léčby."
           }
         },
         "da" : {
@@ -321019,8 +321063,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Trio has not run in %lld minutes."
+            "state" : "translated",
+            "value" : "Trio neprovedlo cyklus smyčky už %lld minut."
           }
         },
         "da" : {
@@ -321929,8 +321973,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Trio is holding sensitivity at 100% and ignoring these settings."
+            "state" : "translated",
+            "value" : "Trio udržuje citlivost na 100 % a tato nastavení ignoruje."
           }
         },
         "da" : {
@@ -322189,8 +322233,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Trio leaves your basal alone unless your glucose goes low."
+            "state" : "translated",
+            "value" : "Trio ponechává bazál beze změny, pokud glykémie neklesne příliš nízko."
           }
         },
         "da" : {
@@ -322580,8 +322624,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Trio may lower or stop your basal insulin when it forecasts you are heading low. It will never give extra insulin to bring a high down.\nTrio does not wait for one set glucose number. It watches your forecast and lowers basal early. While this mode is on, Trio acts as if your Max IOB is 0. Your saved setting does not change."
+            "state" : "translated",
+            "value" : "Pokud Trio předpovídá pokles glykémie do nízkých hodnot, může snížit nebo zastavit podávání bazálního inzulínu. Nikdy nepodá další inzulín ke snížení vysoké glykémie.\nTrio nečeká na dosažení jedné pevně stanovené hodnoty glykémie. Sleduje předpověď a snižuje bazál v předstihu. V tomto režimu se chová, jako by maximální IOB bylo 0. Uložené nastavení se nemění."
           }
         },
         "da" : {
@@ -322701,7 +322745,14 @@
       }
     },
     "Trio may lower or stop your basal insulin when it forecasts you are heading low. It will never give extra insulin to bring a high down.\nTrio does not wait for one set glucose number. It watches your forecast and lowers basal early. While this mode is on, Trio acts as if your Max IOB is 0. Your saved setting does not change.\nIf IOB is negative from LGS lowering your basal, it may give additional insulin until IOB reaches 0." : {
-
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pokud Trio předpovídá pokles glykémie do nízkých hodnot, může snížit nebo zastavit podávání bazálního inzulínu. Nikdy nepodá další inzulín ke snížení vysoké glykémie.\nTrio nečeká na dosažení jedné pevně stanovené hodnoty glykémie. Sleduje předpověď a snižuje bazál v předstihu. V tomto režimu se chová, jako by maximální IOB bylo 0. Uložené nastavení se nemění.\nPokud je IOB záporné kvůli snížení bazálu v režimu ochrany před nízkou glykémií (LGS), může Trio podávat další inzulín, dokud IOB nedosáhne 0."
+          }
+        }
+      }
     },
     "Trio may only lower basal insulin. It will not correct highs." : {
       "localizations" : {
@@ -322713,8 +322764,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Trio may only lower basal insulin. It will not correct highs."
+            "state" : "translated",
+            "value" : "Trio může bazál pouze snížit. Vysokou glykémii nebude korigovat."
           }
         },
         "da" : {
@@ -322843,8 +322894,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Trio may only lower your basal. It will not correct a high."
+            "state" : "translated",
+            "value" : "Trio může pouze snížit bazál. Vysokou glykémii nebude korigovat."
           }
         },
         "da" : {
@@ -323105,8 +323156,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Trio Not Looping"
+            "state" : "translated",
+            "value" : "Smyčka Tria nepracuje"
           }
         },
         "da" : {
@@ -323365,8 +323416,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Trio only shows what it would do. It never changes your insulin."
+            "state" : "translated",
+            "value" : "Trio pouze ukazuje, co by udělalo. Podávání inzulínu nemění."
           }
         },
         "da" : {
@@ -324145,8 +324196,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Trio steps in only if your glucose goes low."
+            "state" : "translated",
+            "value" : "Trio zasáhne pouze při nízké glykémii."
           }
         },
         "da" : {
@@ -324275,8 +324326,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Trio still shows what it would do, but it never changes your insulin. Your pump keeps running the basal rates you set, and every dose is your choice. Trio is running in manual mode. It will not stop a low or fix a high for you."
+            "state" : "translated",
+            "value" : "Trio nadále ukazuje, co by provedlo, ale podávání inzulínu nijak neupravuje. Pumpa pokračuje podle tebou nastavených bazálních dávek a o každé dávce rozhoduješ sám. Trio běží v ručním režimu. Samo nezabrání nízké glykémii ani neupraví vysokou."
           }
         },
         "da" : {
@@ -325321,8 +325372,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Trio worked this out but did not send anything to your pump."
+            "state" : "translated",
+            "value" : "Trio vypočítalo postup, ale pumpě nic neodeslalo."
           }
         },
         "da" : {
@@ -325451,8 +325502,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Trio would give"
+            "state" : "translated",
+            "value" : "Trio by podalo"
           }
         },
         "da" : {
@@ -326232,8 +326283,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Try again."
+            "state" : "translated",
+            "value" : "Zkus to znovu."
           }
         },
         "da" : {
@@ -328199,8 +328250,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Unable to open the app"
+            "state" : "translated",
+            "value" : "Aplikaci nelze otevřít"
           }
         },
         "da" : {
@@ -328329,8 +328380,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Unable to render payload."
+            "state" : "translated",
+            "value" : "Obsah nelze zobrazit."
           }
         },
         "da" : {
@@ -328865,8 +328916,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Unavailable"
+            "state" : "translated",
+            "value" : "Nedostupné"
           }
         },
         "da" : {
@@ -329263,8 +329314,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "units"
+            "state" : "translated",
+            "value" : "jednotky"
           }
         },
         "da" : {
@@ -329654,8 +329705,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "units per hour"
+            "state" : "translated",
+            "value" : "jednotek za hodinu"
           }
         },
         "da" : {
@@ -329921,8 +329972,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Unknown determination error."
+            "state" : "translated",
+            "value" : "Neznámá chyba při určování dávky."
           }
         },
         "da" : {
@@ -330443,8 +330494,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "up to date"
+            "state" : "translated",
+            "value" : "aktuální"
           }
         },
         "da" : {
@@ -330574,8 +330625,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "update available"
+            "state" : "translated",
+            "value" : "je dostupná aktualizace"
           }
         },
         "da" : {
@@ -332410,7 +332461,14 @@
       }
     },
     "Upload CGM Sensor States" : {
-
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nahrávat stavy senzoru CGM"
+          }
+        }
+      }
     },
     "Upload Glucose" : {
       "localizations" : {
@@ -332945,8 +333003,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Urgent Low"
+            "state" : "translated",
+            "value" : "Kriticky nízká glykémie"
           }
         },
         "da" : {
@@ -333075,8 +333133,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Urgent Low Glucose"
+            "state" : "translated",
+            "value" : "Kriticky nízká glykémie"
           }
         },
         "da" : {
@@ -333205,8 +333263,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Urgent Low Threshold"
+            "state" : "translated",
+            "value" : "Prahová hodnota kriticky nízké glykémie"
           }
         },
         "da" : {
@@ -333465,8 +333523,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Use \"What's sent\" above to inspect the exact JSON payload before deciding."
+            "state" : "translated",
+            "value" : "Před rozhodnutím si výše v části „Co se odesílá“ prohlédni přesný obsah JSON."
           }
         },
         "da" : {
@@ -334000,8 +334058,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Use CGM App Alerts"
+            "state" : "translated",
+            "value" : "Používat upozornění aplikace CGM"
           }
         },
         "da" : {
@@ -334934,8 +334992,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Use this to check whether your basal rates hold you steady. Trio makes no changes unless your glucose goes low. Then it stops your basal until you come back up.\nTrio also stops adjusting for sensitivity, so you see your own settings at work. Turning this on cancels any temp basal Trio set. Use it for short, planned times."
+            "state" : "translated",
+            "value" : "Tento režim slouží k ověření, zda nastavené bazální dávky udržují glykémii stabilní. Trio nic neupravuje, pokud glykémie neklesne do nízkých hodnot. Pak zastaví bazální podávání, dokud glykémie znovu nestoupne.\nTrio také přestane provádět úpravy podle citlivosti, takže můžeš sledovat účinek vlastních nastavení. Zapnutí režimu zruší dočasný bazál nastavený Triem. Používej ho jen po krátkou, předem plánovanou dobu."
           }
         },
         "da" : {
@@ -337568,8 +337626,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "View Statistics"
+            "state" : "translated",
+            "value" : "Zobrazit statistiky"
           }
         },
         "da" : {
@@ -341376,8 +341434,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "What is sent"
+            "state" : "translated",
+            "value" : "Co se odesílá"
           }
         },
         "da" : {
@@ -341636,8 +341694,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "What stays on your device"
+            "state" : "translated",
+            "value" : "Co zůstává v zařízení"
           }
         },
         "da" : {
@@ -341897,8 +341955,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "What's Changed At A Glance"
+            "state" : "translated",
+            "value" : "Přehled změn"
           }
         },
         "da" : {
@@ -342028,8 +342086,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "What's New?"
+            "state" : "translated",
+            "value" : "Co je nového?"
           }
         },
         "da" : {
@@ -342288,8 +342346,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "What's sent"
+            "state" : "translated",
+            "value" : "Co se odesílá"
           }
         },
         "da" : {
@@ -342809,8 +342867,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "When enabled, long-pressing the + button on the home screen opens a Quick-Pick Treatments sheet. It suggests up to three bolus amounts and, if you have carb history, up to three carb amounts based on what you typically enter at this time of day, weighted by recency and day type (weekday vs. weekend)."
+            "state" : "translated",
+            "value" : "Po zapnutí se dlouhým podržením tlačítka + na úvodní obrazovce otevře rychlý výběr záznamů. Nabídne až tři množství bolusu a při dostupné historii sacharidů také až tři množství sacharidů. Návrhy vycházejí z obvyklých záznamů v tuto denní dobu a zohledňují jejich stáří i to, zda jde o pracovní den, nebo víkend."
           }
         },
         "da" : {
@@ -343329,8 +343387,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "When enabled, the live activity widget on the lock screen will show glucose forecasts. The visual representation will be the same as in the Main view. To change between Cone and Lines, change the setting under Features - User Interface - Forecast Display Type."
+            "state" : "translated",
+            "value" : "Po zapnutí bude widget živé aktivity na zamčené obrazovce zobrazovat předpověď glykémie stejně jako hlavní obrazovka. Mezi kuželem a čarami lze přepnout v nabídce Funkce – Uživatelské rozhraní – Typ zobrazení předpovědi."
           }
         },
         "da" : {
@@ -344109,8 +344167,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "When telemetry is disabled, Trio still sends a minimal request every 24 hours so developers can track the number of active users per version. It carries only the app version, a randomly-generated install UUID that cannot be traced back to you, what triggered the request, and the type of any prior telemetry send error."
+            "state" : "translated",
+            "value" : "I při vypnuté telemetrii Trio každých 24 hodin odesílá minimální požadavek, aby vývojáři mohli sledovat počet aktivních uživatelů jednotlivých verzí. Obsahuje pouze verzi aplikace, náhodně vygenerovaný identifikátor instalace UUID, který nelze přiřadit ke konkrétní osobě, důvod odeslání a typ případné předchozí chyby při odesílání telemetrie."
           }
         },
         "da" : {
@@ -345160,10 +345218,24 @@
       }
     },
     "When your CGM reports a state where it cannot give a usable reading, such as a sensor error or warmup, Trio uploads that state to Nightscout as a note." : {
-
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Když CGM hlásí stav, při kterém nemůže poskytovat použitelné hodnoty, například chybu senzoru nebo zahřívání, Trio tento stav nahraje do Nightscoutu jako poznámku."
+          }
+        }
+      }
     },
     "When your CGM reports a state where it cannot give a usable reading, such as a sensor error or warmup, Trio uploads that state to Nightscout as a note. Supported for Dexcom G6 and G7." : {
-
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Když CGM hlásí stav, při kterém nemůže poskytovat použitelné hodnoty, například chybu senzoru nebo zahřívání, Trio tento stav nahraje do Nightscoutu jako poznámku. Podporováno pro Dexcom G6 a G7."
+          }
+        }
+      }
     },
     "which is below your Threshold (" : {
       "comment" : "Bolus pop-up / Alert string. Make translations concise!",
@@ -346368,8 +346440,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Window Boundaries"
+            "state" : "translated",
+            "value" : "Hranice časových oken"
           }
         },
         "da" : {
@@ -349114,8 +349186,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Your CGM app handles alerts (Dexcom G6 / One, G7 / One+, or xDrip4iOS). Turn off to let Trio alert you."
+            "state" : "translated",
+            "value" : "Upozornění zajišťuje aplikace CGM (Dexcom G6 / One, G7 / One+ nebo xDrip4iOS). Vypnutím je převezme Trio."
           }
         },
         "da" : {
@@ -349244,8 +349316,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Your CGM has no companion app, so Trio handles alarms."
+            "state" : "translated",
+            "value" : "CGM nemá doprovodnou aplikaci, takže upozornění zajišťuje Trio."
           }
         },
         "da" : {
@@ -349512,8 +349584,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Your glucose may go below %2$@ in %1$d min."
+            "state" : "translated",
+            "value" : "Glykémie může za %1$d min klesnout pod %2$@."
           }
         },
         "da" : {
@@ -350163,8 +350235,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Your most-used amounts at similar times on similar days. Tap a bolus, a carb amount, or both."
+            "state" : "translated",
+            "value" : "Nejpoužívanější množství v podobnou dobu a podobné dny. Klepni na bolus, sacharidy nebo obojí."
           }
         },
         "da" : {
@@ -350958,8 +351030,8 @@
         },
         "cs" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Zooms continuously, between one hour and a full day on screen."
+            "state" : "translated",
+            "value" : "Plynule mění přiblížení grafu od jedné hodiny až po celý den."
           }
         },
         "da" : {
